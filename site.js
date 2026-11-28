@@ -216,6 +216,13 @@ function jxJeux(){ return (C.journee.jeux||[]).filter(g=>g && g.nom).map(g=>{ co
 function jxPlaces(n, places){ return n >= places ? `<b title="Assez de joueurs : la partie est assurée">Complète ✓</b>` : `<b>${n} / ${places}</b> inscrit${n>1?"s":""}`; }
 function jxMaj(d){   // compteurs en direct (script Google)
   if(!d || typeof d.total !== "number") return;
+  const compte = nom => Object.entries(d.jeux||{}).filter(([k])=>memeNom(k, nom)).reduce((s,[,v])=>s+Number(v||0), 0);
+  const zone = document.getElementById("jx-apportes"), coches = document.getElementById("jx-coches-apport");
+  if(zone && Array.isArray(d.apportes)){
+    zone.innerHTML = d.apportes.length ? d.apportes.map(a=>jxCarteApport(a, compte(a.jeu))).join("") : jxVide();
+    if(coches){ const deja = new Set([...coches.querySelectorAll("input:checked")].map(i=>i.value));
+      coches.innerHTML = d.apportes.map(a=>`<label class="check"><input type="checkbox" name="jeux" value="${esc(a.jeu)}"${deja.has(a.jeu)?" checked":""}> ${esc(a.jeu)} <em>(apporté par ${esc(a.par||"un joueur")})</em></label>`).join(""); }
+  }
   const t = document.querySelector(".jx-compteur"); if(t) t.innerHTML = `<b>${d.total}</b><span>${d.total>1?"personnes inscrites":"personne inscrite"}</span>`;
   document.querySelectorAll(".jx-jeu[data-nom]").forEach(c=>{
     const nom = c.dataset.nom, places = Number(c.dataset.places)||4;
@@ -226,6 +233,15 @@ function jxMaj(d){   // compteurs en direct (script Google)
     c.querySelector(".jx-places").innerHTML = jxPlaces(n, places);
   });
 }
+function jxVide(){ return `<div class="jx-vide">Aucun jeu proposé pour l'instant. Vous avez un jeu dont vous n'avez jamais les joueurs ? <a href="#inscription">Proposez-le dans le formulaire</a> : il apparaîtra ici.</div>`; }
+function jxCarteApport(a, n){ const l = ludoDe(a.jeu), places = Number(a.joueurs)||4, pc = Math.min(100, Math.round(n/places*100));
+  return `<article class="card jx-jeu jx-apport${n>=places?" plein":""}" data-nom="${esc(a.jeu)}" data-places="${places}">
+    <div class="jx-img">${l&&l.image?`<img src="${esc(l.image)}" alt="Boîte de ${esc(a.jeu)}" loading="lazy">`:`<span class="mono">${esc(String(a.jeu).slice(0,2))}</span>`}</div>
+    <div class="jx-body"><h3>${esc(l?l.nom:a.jeu)}</h3>
+      ${l?`<p class="jx-meta">${[l.joueurs_max?`${l.joueurs_min||""}${l.joueurs_min&&l.joueurs_min!==l.joueurs_max?" à ":""}${l.joueurs_max} joueurs`:"", l.duree_max?`${l.duree_max} min`:"", l.poids?"Poids "+String(Math.round(l.poids*10)/10).replace(".",",")+"/5":""].filter(Boolean).map(esc).join(" · ")}</p>`:""}
+      <p class="jx-chez">Apporté par <b>${esc(a.par||"un joueur")}</b> · ${places} joueurs</p>
+      <div class="jx-jauge"><i style="width:${pc}%"></i></div>
+      <div class="jx-bas"><p class="jx-places">${jxPlaces(n, places)}</p><a class="btn small jx-go" href="#inscription" data-jeu="${esc(a.jeu)}">Je veux y jouer</a></div></div></article>`; }
 function journee(){
   const E = C.journee, J = jxJeux(), tot = Number(E.inscrits)||0;
   const duree = l => l && l.duree_max ? (l.duree_min && l.duree_min!==l.duree_max ? `${l.duree_min} à ${l.duree_max} min` : `${l.duree_max} min`) : "";
@@ -248,8 +264,12 @@ function journee(){
   + sec(`<ol class="jx-etapes">
       <li><b>Choisissez vos jeux</b><span>Nous vous proposons ${J.length} gros jeux, et vous pouvez aussi en choisir d'autres dans <a href="ludotheque.html">notre ludothèque</a> (${LUDO.length} jeux). Inscrivez-vous seul ou en groupe : votre place est réservée.</span></li>
       <li><b>On s'occupe de tout</b><span>On vous installe, on complète la table si nécessaire avec d'autres joueurs inscrits et on vous explique les règles : vous n'avez plus qu'à jouer.</span></li>
-      <li><b>Venez avec vos gros jeux !</b><span>Apportez le vôtre : indiquez-le dans le formulaire, nous l'annoncerons ici pour que d'autres joueurs s'y inscrivent.</span></li></ol>`)
-  + sec(head("La sélection des Experts", "Ces jeux qu'on ne sort jamais… sauf ce jour-là", `${J.length} jeux hors des sentiers battus : trop longs, trop gros ou trop rares pour une soirée ordinaire. ${(m=>m?"Le "+m[1]+", c'est":"Ce jour-là, c'est")(String(E.date||"").match(/(\d{1,2}(?:er)?\s+[a-zéû]+)/i))} le moment d'y jouer, règles expliquées par nous.`) + `<div class="grid jx-grille${J.length>6?" replie":""}" id="jx-grille">${J.map(carte).join("")}</div>${J.length>6?`<div class="jx-plus-wrap"><button type="button" class="btn ghost" id="jx-tout" aria-controls="jx-grille" aria-expanded="false">Voir les ${J.length} jeux ↓</button></div>`:""}`, "sand")
+      <li><b>Venez avec le jeu dont vous n'avez jamais les joueurs !</b><span>Indiquez-le dans le formulaire avec le nombre de joueurs qu'il vous faut : nous l'annoncerons ici pour réunir sa table.</span></li></ol>`)
+  + sec(head("La sélection des Experts", "Ces jeux qu'on ne sort jamais… sauf ce jour-là", `Ces ${J.length} jeux sont mis en avant parce qu'ils demandent un peu d'organisation : beaucoup de joueurs, plusieurs heures de partie… En vous inscrivant, vous nous aidez à réunir les tables.`) + `<div class="grid jx-grille${J.length>6?" replie":""}" id="jx-grille">${J.map(carte).join("")}</div>${J.length>6?`<div class="jx-plus-wrap"><button type="button" class="btn ghost" id="jx-tout" aria-controls="jx-grille" aria-expanded="false">Voir les ${J.length} jeux ↓</button></div>`:""}
+      ${(()=>{ const CL = (E.classiques||[]).filter(Boolean).map(n=>({n, l: ludoDe(n)})); if(!CL.length) return "";
+        return `<div class="jx-classiques"><div><h3>Et aussi les classiques</h3><p>Pas besoin de réserver : ${CL.slice(0,2).map(c=>esc(c.l?c.l.nom:c.n)).join(", ")} et bien d'autres seront sur nos tables toute la journée.</p></div>
+        <ul>${CL.map(c=>`<li title="${esc(c.l?c.l.nom:c.n)}">${c.l&&c.l.image?`<img src="${esc(c.l.image)}" alt="${esc(c.l.nom)}" loading="lazy">`:`<span>${esc(c.n)}</span>`}</li>`).join("")}</ul></div>`; })()}`, "sand")
+  + sec(head("Proposés par les joueurs", "Ils cherchent des joueurs", "Ces jeux sont apportés par des participants qui n'ont jamais assez de monde autour d'eux pour y jouer. Rejoignez leur table !") + `<div class="grid jx-grille" id="jx-apportes">${jxVide()}</div>`)
   + sec(`<div class="jx-form-wrap" id="inscription"><div><span class="hand">Inscription</span><h2>Réservez votre place</h2><p>Une inscription par groupe suffit. Vous recevrez une confirmation par e-mail.</p>
         <div class="jx-pourquoi"><b>Pourquoi vous demander vos jeux ?</b><p>Ça nous aide énormément : nous savons ainsi quelles boîtes apporter et quelles règles réviser avant le jour J, pour vous les expliquer dans les meilleures conditions. Même si vous hésitez, cochez tout ce qui vous tente !</p></div>
         ${lines(E.besoins).length?`<div class="card jx-besoins"><h3>Envie de nous aider ?</h3><ul class="besoins">${lines(E.besoins).map(b=>`<li>${meeple()}<span>${esc(b)}</span></li>`).join("")}</ul><a class="btn ghost small" href="contact.html?objet=evenement">Proposer votre aide</a></div>`:""}</div>
@@ -257,12 +277,15 @@ function journee(){
         <div class="duo-ch"><label for="jx-nom">Prénom et nom<input id="jx-nom" name="nom" required maxlength="60" autocomplete="name"></label>
         <label for="jx-mail">E-mail<input id="jx-mail" name="email" type="email" required autocomplete="email"></label></div>
         <label for="jx-nb">Combien êtes-vous ?<select id="jx-nb" name="personnes" required>${[1,2,3,4,5,6].map(i=>`<option value="${i}">${i} personne${i>1?"s":""}</option>`).join("")}</select></label>
-        <fieldset><legend>Les jeux qui vous intéressent</legend><p class="jx-aide">Cochez-en autant que vous voulez : c'est ce qui nous permet d'apporter les bons jeux et de préparer leurs règles.</p><div class="jx-coches">${J.map((g,i)=>`<label class="check"><input type="checkbox" name="jeux" value="${esc(g.nom)}"${g.inscrits>=g.places?" data-plein":""}> ${esc(g.nom)}</label>`).join("")}</div></fieldset>
+        <fieldset><legend>Les jeux qui vous intéressent</legend><p class="jx-aide">Cochez-en autant que vous voulez : c'est ce qui nous permet d'apporter les bons jeux et de préparer leurs règles.</p><div class="jx-coches">${J.map((g,i)=>`<label class="check"><input type="checkbox" name="jeux" value="${esc(g.nom)}"${g.inscrits>=g.places?" data-plein":""}> ${esc(g.nom)}</label>`).join("")}</div><div class="jx-coches jx-coches-apport" id="jx-coches-apport"></div></fieldset>
         <div class="jx-autres"><label for="jx-autre">D'autres jeux de notre ludothèque ? (facultatif, autant que vous voulez)</label>
           <div class="jx-ajout"><input id="jx-autre" list="jx-ludo" placeholder="Tapez le nom d'un jeu…" autocomplete="off"><button type="button" class="btn ghost small" id="jx-plus">Ajouter</button></div>
           <ul class="jx-puces" id="jx-puces" aria-live="polite"></ul><input type="hidden" name="autre_jeu" id="jx-autres-val"></div>
         <datalist id="jx-ludo">${LUDO.map(j=>`<option value="${esc(j.nom)}">`).join("")}</datalist>
-        <label for="jx-apporte">Vous apportez un jeu ? Lequel, et pour combien de joueurs (facultatif)<input id="jx-apporte" name="jeu_apporte" placeholder="Ex. : Twilight Imperium, 6 joueurs"></label>
+        <fieldset class="jx-apport-f"><legend>Le jeu dont vous n'avez jamais les joueurs ? (facultatif)</legend>
+          <label for="jx-apporte">Le jeu que vous apportez<input id="jx-apporte" name="jeu_apporte" list="jx-ludo" placeholder="Ex. : Twilight Imperium" autocomplete="off"></label>
+          <label for="jx-japp">Joueurs qu'il vous faut (vous compris)<select id="jx-japp" name="joueurs_apporte">${[2,3,4,5,6,7,8,9,10].map(i=>`<option${i===6?" selected":""}>${i}</option>`).join("")}</select></label>
+          <p class="jx-aide">Nous vous confirmons par e-mail avant de l'annoncer dans « Ils cherchent des joueurs ».</p></fieldset>
         <fieldset class="jx-resto"><legend>Restauration sur place ? <abbr title="obligatoire">*</abbr></legend>
           <label class="check"><input type="radio" name="restauration" value="Oui" required> Oui</label>
           <label class="check"><input type="radio" name="restauration" value="Non"> Non</label>
@@ -711,7 +734,7 @@ if(jxf){
   champ.addEventListener("input", e=>{ if(!e.inputType || e.inputType === "insertReplacementText"){ if(LUDO.some(j=>j.nom === champ.value)) ajoute(champ.value); } });
   puces.addEventListener("click", e=>{ const b = e.target.closest("button[data-i]"); if(b){ autres.splice(Number(b.dataset.i),1); dessine(); } });
   if(pre && !coche(pre)) ajoute(pre);
-  document.querySelectorAll(".jx-go").forEach(a=>a.addEventListener("click", e=>{ e.preventDefault(); coche(a.dataset.jeu); document.getElementById("inscription").scrollIntoView({behavior:"smooth"}); }));
+  document.addEventListener("click", e=>{ const a = e.target.closest(".jx-go"); if(!a) return; e.preventDefault(); coche(a.dataset.jeu); document.getElementById("inscription").scrollIntoView({behavior:"smooth"}); });
   const repas = jxf.querySelector(".jx-repas");
   jxf.querySelectorAll('input[name="restauration"]').forEach(r=>r.addEventListener("change", ()=>{ repas.hidden = jxf.elements.restauration.value !== "Oui"; }));
   jxf.addEventListener("submit", async e=>{
@@ -722,6 +745,7 @@ if(jxf){
     if(!jeux.length && !jxf.elements.autre_jeu.value.trim() && !jxf.elements.jeu_apporte.value.trim()){ st.className="status err"; st.textContent="Choisissez au moins un jeu (ou indiquez celui que vous apportez)."; return; }
     const d = new FormData(jxf), nb = d.get("personnes"), resto = d.get("restauration");
     d.delete("jeux"); d.set("jeux", jeux.join(", ") || "—");
+    if(!String(d.get("jeu_apporte")||"").trim()) d.delete("joueurs_apporte");
     if(resto !== "Oui"){ d.delete("repas_midi"); d.delete("repas_soir"); d.delete("regime"); }
     d.set("_subject", `Journée des Experts : ${d.get("nom")} (${nb} pers.)` + (resto==="Oui" ? ` · repas midi ${d.get("repas_midi")}, soir ${d.get("repas_soir")}` : " · sans repas"));
     btn.disabled = true; st.className="status"; st.textContent="Envoi…";

@@ -11,11 +11,14 @@
  * - Un e-mail est envoyé à l'association à chaque inscription.
  * - Le site lit uniquement les TOTAUX (personnes inscrites, intéressés par jeu) : jamais les noms ni les e-mails.
  * - Supprimer une ligne (doublon, annulation) corrige automatiquement les compteurs du site.
+ * - Jeu apporté par un participant : il n'apparaît dans « Ils cherchent des joueurs » qu'une fois
+ *   la case « Publier le jeu apporté » cochée dans la feuille (colonne N).
  */
 
 var EMAIL_ASSO = "meeple@jeu-experts-perigord.fr,sobled24@gmail.com";
 var COLONNES = ["Date", "Nom", "E-mail", "Personnes", "Jeux", "Autre jeu demandé", "Jeu apporté",
-                "Restauration", "Repas midi", "Repas soir", "Régime / allergies", "Message"];
+                "Restauration", "Repas midi", "Repas soir", "Régime / allergies", "Message",
+                "Joueurs pour le jeu apporté", "Publier le jeu apporté"];
 
 function feuille_() {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -25,6 +28,9 @@ function feuille_() {
     sh.appendRow(COLONNES);
     sh.setFrozenRows(1);
     sh.getRange(1, 1, 1, COLONNES.length).setFontWeight("bold");
+  }
+  if (sh.getLastColumn() < COLONNES.length) {            // feuille créée avec une version précédente du script
+    sh.getRange(1, 1, 1, COLONNES.length).setValues([COLONNES]).setFontWeight("bold");
   }
   if (!ss.getSheetByName("Récap")) {
     var r = ss.insertSheet("Récap");
@@ -53,7 +59,9 @@ function doPost(e) {
     var resto = p.restauration === "Oui";
     sh.appendRow([new Date(), p.nom, p.email, nombre_(p.personnes) || 1, p.jeux || "", p.autre_jeu || "",
                   p.jeu_apporte || "", p.restauration || "", resto ? nombre_(p.repas_midi) : 0,
-                  resto ? nombre_(p.repas_soir) : 0, resto ? (p.regime || "") : "", p.message || ""]);
+                  resto ? nombre_(p.repas_soir) : 0, resto ? (p.regime || "") : "", p.message || "",
+                  p.jeu_apporte ? (nombre_(p.joueurs_apporte) || "") : "", ""]);
+    if (p.jeu_apporte) sh.getRange(sh.getLastRow(), 14).insertCheckboxes();   // à cocher pour publier le jeu
   } finally {
     lock.releaseLock();
   }
@@ -62,7 +70,7 @@ function doPost(e) {
       "Nouvelle inscription à la Journée des Experts", "",
       "Nom : " + p.nom, "E-mail : " + p.email, "Personnes : " + (p.personnes || 1),
       "Jeux : " + (p.jeux || "—"), "Autre jeu demandé : " + (p.autre_jeu || "—"),
-      "Jeu apporté : " + (p.jeu_apporte || "—"),
+      "Jeu apporté : " + (p.jeu_apporte ? p.jeu_apporte + " (" + (p.joueurs_apporte || "?") + " joueurs) → cochez « Publier le jeu apporté » dans la feuille pour l'annoncer sur le site" : "—"),
       "Restauration : " + (p.restauration || "—") + (p.restauration === "Oui" ? " (midi " + nombre_(p.repas_midi) + ", soir " + nombre_(p.repas_soir) + ")" : ""),
       "Régime / allergies : " + (p.regime || "—"), "Message : " + (p.message || "—"), "",
       "Toutes les inscriptions : " + SpreadsheetApp.getActiveSpreadsheet().getUrl()
@@ -74,9 +82,9 @@ function doPost(e) {
 
 function doGet() {
   var sh = feuille_();
-  var n = sh.getLastRow() - 1, total = 0, jeux = {}, groupes = 0;
+  var n = sh.getLastRow() - 1, total = 0, jeux = {}, groupes = 0, apportes = [];
   if (n > 0) {
-    var lignes = sh.getRange(2, 1, n, 5).getValues();   // Date, Nom, E-mail, Personnes, Jeux
+    var lignes = sh.getRange(2, 1, n, COLONNES.length).getValues();
     lignes.forEach(function (l) {
       if (!l[1]) return;
       var pers = nombre_(l[3]) || 1;
@@ -84,9 +92,14 @@ function doGet() {
       String(l[4] || "").split(",").forEach(function (j) {
         j = j.trim(); if (j && j !== "—") jeux[j] = (jeux[j] || 0) + pers;
       });
+      var app = String(l[6] || "").trim();
+      if (app && l[13] === true) {                       // jeu apporté, publication validée
+        apportes.push({ jeu: app, joueurs: nombre_(l[12]) || 4, par: String(l[1]).trim().split(/\s+/)[0] });
+        jeux[app] = (jeux[app] || 0) + pers;             // le groupe qui l'apporte compte dans sa table
+      }
     });
   }
-  return json_({ total: total, groupes: groupes, jeux: jeux, maj: new Date().toISOString() });
+  return json_({ total: total, groupes: groupes, jeux: jeux, apportes: apportes, maj: new Date().toISOString() });
 }
 
 function json_(o) {
