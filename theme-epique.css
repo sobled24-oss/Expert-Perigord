@@ -461,3 +461,17 @@ a.card:hover .fest-cta{filter:brightness(1.12)}
 .jx-coches-apport:empty{display:none}
 .jx-coches-apport em{color:#A99F8E}
 @media (max-width:760px){.jx-classiques{grid-template-columns:1fr}.jx-classiques ul{justify-content:flex-start}}
+
+/* Journée : version simplifiée */
+.jx-sous{margin:34px 0 14px;font-size:1rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.jx-sous span{font-family:var(--f-body,inherit);font-size:.88rem;font-weight:400;letter-spacing:0;text-transform:none;color:#CFC6B6}
+.jx-classiques-ligne{margin:26px 0 0;text-align:center;color:#CFC6B6;font-size:.95rem}
+.jx-badge{display:inline-block;padding:2px 8px;margin-right:4px;border:1px solid rgba(120,170,220,.6);color:#BBD5EE;font-size:.72rem;letter-spacing:.04em}
+.jx-aide-g{margin-top:14px;color:#A99F8E;font-size:.9rem}.jx-aide-g a{color:var(--gold-hi)}
+.jx-options{border:1px solid var(--line);padding:0}
+.jx-options[open]{padding-bottom:14px}
+.jx-options summary{cursor:pointer;padding:12px 14px;font-weight:700;color:#E6DECF;list-style:none}
+.jx-options summary::-webkit-details-marker{display:none}
+.jx-options summary::before{content:"+";display:inline-block;width:1.2em;color:var(--gold-hi);font-weight:700}
+.jx-options[open] summary::before{content:"–"}
+.jx-options > *:not(summary){margin:12px 14px 0}
