@@ -288,8 +288,7 @@ function journee(){
         <datalist id="jx-ludo">${LUDO.map(j=>`<option value="${esc(j.nom)}">`).join("")}</datalist>
         <fieldset class="jx-apport-f"><legend>Vous apportez votre jeu ?</legend>
           <label for="jx-apporte">Le jeu que vous apportez<input id="jx-apporte" name="jeu_apporte" list="jx-ludo" placeholder="Ex. : Twilight Imperium" autocomplete="off"></label>
-          <label for="jx-japp">Joueurs qu'il vous faut (vous compris)<select id="jx-japp" name="joueurs_apporte">${[2,3,4,5,6,7,8,9,10].map(i=>`<option${i===6?" selected":""}>${i}</option>`).join("")}</select></label>
-          <p class="jx-aide">S'il vous manque des joueurs, nous l'annoncerons sur cette page après vous avoir confirmé par e-mail.</p></fieldset>
+          <label for="jx-japp">Joueurs qu'il vous faut (vous compris)<select id="jx-japp" name="joueurs_apporte">${[2,3,4,5,6,7,8,9,10].map(i=>`<option${i===6?" selected":""}>${i}</option>`).join("")}</select></label></fieldset>
         <label for="jx-msg">Un message ?<textarea id="jx-msg" name="message" rows="3" maxlength="600"></textarea></label>
         </details>
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr" aria-hidden="true">
