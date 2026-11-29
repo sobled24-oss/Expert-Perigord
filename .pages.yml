@@ -552,6 +552,11 @@ content:
               - name: image
                 label: Photo de la boîte (facultatif)
                 type: image
+          - name: classiques
+            label: Les classiques (sans réservation)
+            type: string
+            list: true
+            description: "Les jeux « faciles à organiser » qui seront aussi sur les tables : tapez simplement leur nom, la boîte vient de la ludothèque."
           - name: besoins
             label: Ce que nous cherchons (un besoin par ligne)
             type: text
