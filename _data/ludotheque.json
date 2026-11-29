@@ -4,7 +4,7 @@
   "Darnethil",
   "skkrohmagnon"
  ],
- "maj": "2026-11-27",
+ "maj": "2026-11-29",
  "jeux": [
   {
    "id": "73369",
@@ -156,7 +156,7 @@
    ],
    "poids": 2.74,
    "age": 12,
-   "note_bgg": 6.69,
+   "note_bgg": 6.68,
    "image": "images/ludotheque/254110.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/254110"
   },
@@ -363,7 +363,7 @@
    "proprietaires": [
     "Philou"
    ],
-   "poids": 3.46,
+   "poids": 3.47,
    "age": 14,
    "note_bgg": 7.97,
    "extensions": [
@@ -1772,7 +1772,7 @@
    ],
    "poids": 1.16,
    "age": 8,
-   "note_bgg": 7.38,
+   "note_bgg": 7.37,
    "image": "images/ludotheque/92828.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/92828"
   },
@@ -1988,7 +1988,7 @@
    ],
    "poids": 3.71,
    "age": 14,
-   "note_bgg": 7.81,
+   "note_bgg": 7.82,
    "extensions": [
     {
      "id": "184256",
@@ -4159,7 +4159,7 @@
    ],
    "poids": 3.44,
    "age": 14,
-   "note_bgg": 7.36,
+   "note_bgg": 7.35,
    "image": "images/ludotheque/471157.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/471157"
   },
@@ -4253,7 +4253,7 @@
    "proprietaires": [
     "Philou"
    ],
-   "poids": 3.77,
+   "poids": 3.78,
    "age": 14,
    "note_bgg": 8.62,
    "image": "images/ludotheque/381248.jpg",
@@ -5131,7 +5131,7 @@
    ],
    "poids": 3.77,
    "age": 14,
-   "note_bgg": 8.55,
+   "note_bgg": 8.54,
    "image": "images/ludotheque/381246.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/381246"
   },
@@ -5148,7 +5148,7 @@
    ],
    "poids": 2.84,
    "age": 12,
-   "note_bgg": 7.64,
+   "note_bgg": 7.63,
    "image": "images/ludotheque/441696.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/441696"
   },
@@ -5182,7 +5182,7 @@
    ],
    "poids": 4.27,
    "age": 14,
-   "note_bgg": 7.94,
+   "note_bgg": 7.95,
    "image": "images/ludotheque/382518.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/382518"
   },
@@ -5634,7 +5634,7 @@
    "proprietaires": [
     "Tim"
    ],
-   "poids": 2.59,
+   "poids": 2.6,
    "age": 14,
    "note_bgg": 7.75,
    "image": "images/ludotheque/271896.jpg",
@@ -5703,9 +5703,9 @@
    "proprietaires": [
     "Pat"
    ],
-   "poids": 3.36,
+   "poids": 3.42,
    "age": 13,
-   "note_bgg": 8.03,
+   "note_bgg": 8.01,
    "extensions": [
     {
      "id": "402017",
@@ -6140,7 +6140,7 @@
    "proprietaires": [
     "Pat"
    ],
-   "poids": 2.58,
+   "poids": 2.59,
    "age": 12,
    "note_bgg": 7.33,
    "extensions": [
@@ -6536,7 +6536,7 @@
    ],
    "poids": 3.0,
    "age": 13,
-   "note_bgg": 7.94,
+   "note_bgg": 7.93,
    "extensions": [
     {
      "id": "421387",
