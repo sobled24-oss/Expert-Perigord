@@ -265,7 +265,7 @@ function journee(){
   + sec(`<ol class="jx-etapes">
       <li><b>Choisissez vos jeux</b><span>Cochez ceux qui vous tentent, parmi notre sélection ou <a href="ludotheque.html">notre ludothèque</a>. Seul ou en groupe.</span></li>
       <li><b>On réunit les tables</b><span>On complète les tables si nécessaire et on vous explique les règles.</span></li>
-      <li><b>Ou venez avec le vôtre</b><span>Vous êtes plusieurs ? Apportez votre jeu. Il vous manque des joueurs ? On les trouve pour vous.</span></li></ol>`)
+      <li><b>Ou venez avec le vôtre</b><span>Vous êtes plusieurs et vous voulez jouer à votre propre jeu ? Pas de souci, apportez-le !</span></li></ol>`)
   + sec(head("Au programme", "Ces jeux qu'on ne sort jamais… sauf ce jour-là", "Des jeux qui demandent un peu d'organisation : beaucoup de joueurs, plusieurs heures de partie. Inscrivez-vous, on réunit les tables.") + `<div class="grid jx-grille${J.length>6?" replie":""}" id="jx-grille">${J.map(carte).join("")}</div>${J.length>6?`<div class="jx-plus-wrap"><button type="button" class="btn ghost" id="jx-tout" aria-controls="jx-grille" aria-expanded="false">Voir les ${J.length} jeux ↓</button></div>`:""}
       <div id="jx-apportes-wrap" hidden><h3 class="jx-sous">Proposés par des joueurs <span>ils cherchent des partenaires, rejoignez leur table !</span></h3><div class="grid jx-grille" id="jx-apportes"></div></div>
       ${(()=>{ const CL = (E.classiques||[]).filter(Boolean).map(n=>{ const l = ludoDe(n); return l ? l.nom : n; }); return CL.length ? `<p class="jx-classiques-ligne">Et toujours quelques classiques dans nos sacs (${CL.slice(0,3).map(esc).join(", ")}…), à sortir selon les envies, sans réservation.</p>` : ""; })()}`, "sand")
