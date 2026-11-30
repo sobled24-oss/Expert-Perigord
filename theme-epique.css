@@ -497,3 +497,8 @@ a.card:hover .fest-cta{filter:brightness(1.12)}
 #jx-apportes-wrap .jx-sous{margin-top:26px}
 @media (max-width:520px){.jx-liste{grid-template-columns:1fr}.jx-ligne{grid-template-columns:44px 1fr 62px 32px;gap:9px}.jx-mini{width:44px;height:44px}.jx-plus{width:32px;height:32px}}
 @media (max-width:520px){.jx-l-txt h3{white-space:normal;line-height:1.2}}
+
+/* Accueil : Notre ADN */
+.piliers.adn .wrap{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:clamp(30px,4vw,48px) clamp(20px,6vw,90px)}
+.piliers.adn h2{margin:0;max-width:30ch;font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.25;color:var(--gold-hi)}
+.piliers.adn p{margin:0;max-width:68ch;color:#D8CFBF;line-height:1.7;font-size:1.05rem}

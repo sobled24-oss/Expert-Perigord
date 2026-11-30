@@ -389,8 +389,21 @@ content:
         path: _data/accueil.yml
         format: yaml
         fields:
+          - name: adn
+            label: Notre ADN (sous la bannière)
+            type: object
+            fields:
+              - name: slogan
+                label: Slogan
+                type: string
+              - name: texte
+                label: Texte
+                type: text
+              - name: devise
+                label: Devise courte (pied de page)
+                type: string
           - name: piliers
-            label: Les trois piliers (sous la bannière)
+            label: Les trois piliers (anciens, plus affichés si « Notre ADN » est rempli)
             type: object
             list:
               min: 3

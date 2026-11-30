@@ -6,6 +6,7 @@ layout: null
 {% assign jeux = site.jeux | sort: "date" | reverse %}{% assign fests = site.festivals | sort: "date" | reverse %}window.CONTENU = {
 "site": {{ site.data.site | jsonify }},
 "piliers": {{ site.data.accueil.piliers | jsonify }},
+"adn": {{ site.data.accueil.adn | jsonify }},
 "histoire": {{ site.data.accueil.histoire | jsonify }},
 "organisateurs": {{ site.data.accueil.organisateurs | jsonify }},
 "evenement": {{ site.data.evenement | jsonify }},

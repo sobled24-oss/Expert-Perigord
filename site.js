@@ -43,7 +43,7 @@ const burger = document.getElementById("burger");
 burger.addEventListener("click", ()=>{ const o = burger.getAttribute("aria-expanded")!=="true"; burger.setAttribute("aria-expanded", o); document.body.classList.toggle("menu-open", o); });
 document.getElementById("bas").innerHTML = `<div class="wrap foot">
   <div class="foot-brand"><a class="brand" href="index.html"><img class="brand-logo" src="images/logo-propre.webp" alt=""><span>${esc(NOM)}</span></a>
-    <span class="hand">Jouer · Apprendre · Partager</span><p>Association de jeux de société experts${S.ville?" · "+esc(S.ville):""}</p></div>
+    <span class="hand">${esc((C.adn && C.adn.devise) || "Jouer · Apprendre · Partager")}</span><p>Association de jeux de société experts${S.ville?" · "+esc(S.ville):""}</p></div>
   <nav class="foot-nav" aria-label="Pages">${PAGES.filter(p=>p[0]!=="inviter").map(([,h,l])=>`<a href="${h}">${l}</a>`).join("")}</nav>
   <div class="foot-cta">${C.echanges.discord?`<a class="btn white small" href="${esc(url(C.echanges.discord))}" target="_blank" rel="noopener">Notre Discord</a>`:""}</div>
 </div>`;
@@ -134,7 +134,8 @@ R.accueil = () => {
   return `
   <div class="banner"><h1 class="sr">${esc(NOM)}, association de jeux de société experts</h1>
     <picture><source media="(max-width:1300px)" srcset="images/banniere-1200.jpg?v=2"><img src="images/banniere.jpg?v=2" width="2048" height="768" alt="Le logo des Experts en Périgord au-dessus d'une table de jeu experts. Association de jeux de société experts : jouer, apprendre, partager."></picture></div>
-  <div class="piliers"><div class="wrap">${C.piliers.slice(0,3).map((p,i)=>`<div class="pilier"><span class="ico">${ICONS[i]}</span><h3>${esc(p.titre)}</h3><p>${esc(p.texte)}</p></div>`).join("")}</div></div>
+  ${C.adn && C.adn.slogan ? `<div class="piliers adn"><div class="wrap"><span class="hand">Notre ADN</span><h2>${esc(C.adn.slogan)}</h2>${C.adn.texte?`<p>${esc(C.adn.texte)}</p>`:""}</div></div>`
+    : `<div class="piliers"><div class="wrap">${C.piliers.slice(0,3).map((p,i)=>`<div class="pilier"><span class="ico">${ICONS[i]}</span><h3>${esc(p.titre)}</h3><p>${esc(p.texte)}</p></div>`).join("")}</div></div>`}
   ${sec(`<div class="intro-home">
       <div class="photo${H.photo?"":" is-logo"}">${H.photo?`<img src="${esc(H.photo)}" alt="Les membres de l'association">`:`<img class="logo" src="images/logo-detoure.webp" alt="Logo des Experts en Périgord">`}</div>
       <div class="txt"><span class="hand">Qui sommes-nous</span><h2>${esc(H.titre||NOM)}</h2><p class="lead" style="color:var(--ink)">${esc(S.intro)}</p>
