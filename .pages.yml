@@ -390,11 +390,17 @@ content:
         format: yaml
         fields:
           - name: adn
-            label: Notre ADN (sous la bannière)
+            label: Qui sommes-nous (encart sous la bannière)
             type: object
             fields:
+              - name: label
+                label: Petit titre doré
+                type: string
+              - name: titre
+                label: Titre
+                type: string
               - name: slogan
-                label: Slogan
+                label: Slogan (phrase de conclusion)
                 type: string
               - name: texte
                 label: Texte

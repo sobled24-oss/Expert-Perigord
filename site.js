@@ -134,13 +134,15 @@ R.accueil = () => {
   return `
   <div class="banner"><h1 class="sr">${esc(NOM)}, association de jeux de société experts</h1>
     <picture><source media="(max-width:1300px)" srcset="images/banniere-1200.jpg?v=2"><img src="images/banniere.jpg?v=2" width="2048" height="768" alt="Le logo des Experts en Périgord au-dessus d'une table de jeu experts. Association de jeux de société experts : jouer, apprendre, partager."></picture></div>
-  ${C.adn && C.adn.slogan ? `<div class="piliers adn"><div class="wrap"><span class="hand">Notre ADN</span><h2>${esc(C.adn.slogan)}</h2>${C.adn.texte?`<p>${esc(C.adn.texte)}</p>`:""}</div></div>`
-    : `<div class="piliers"><div class="wrap">${C.piliers.slice(0,3).map((p,i)=>`<div class="pilier"><span class="ico">${ICONS[i]}</span><h3>${esc(p.titre)}</h3><p>${esc(p.texte)}</p></div>`).join("")}</div></div>`}
+  ${C.adn && (C.adn.texte || C.adn.slogan) ? `<div class="piliers adn"><div class="wrap"><span class="hand">${esc(C.adn.label||"Qui sommes-nous")}</span>${C.adn.titre?`<h2>${esc(C.adn.titre)}</h2>`:""}${C.adn.texte?`<p>${esc(C.adn.texte)}</p>`:""}${C.adn.slogan?`<p class="adn-slogan">« ${esc(C.adn.slogan)} »</p>`:""}
+      ${lines(S.criteres).length?`<div class="meta">${lines(S.criteres).map(c=>`<span class="tag">${meeple()} ${esc(c)}</span>`).join("")}</div>`:""}
+      <div class="btnrow"><a class="btn" href="equipe.html">Découvrir l'équipe</a><a class="btn ghost" href="contact.html?objet=seance">Venir jouer avec nous</a></div></div></div>`
+    : `<div class="piliers"><div class="wrap">${C.piliers.slice(0,3).map((p,i)=>`<div class="pilier"><span class="ico">${ICONS[i]}</span><h3>${esc(p.titre)}</h3><p>${esc(p.texte)}</p></div>`).join("")}</div></div>
   ${sec(`<div class="intro-home">
       <div class="photo${H.photo?"":" is-logo"}">${H.photo?`<img src="${esc(H.photo)}" alt="Les membres de l'association">`:`<img class="logo" src="images/logo-detoure.webp" alt="Logo des Experts en Périgord">`}</div>
       <div class="txt"><span class="hand">Qui sommes-nous</span><h2>${esc(H.titre||NOM)}</h2><p class="lead" style="color:var(--ink)">${esc(S.intro)}</p>
         <div class="meta">${lines(S.criteres).map(c=>`<span class="tag">${meeple()} ${esc(c)}</span>`).join("")}</div>
-        <div class="btnrow"><a class="btn" href="equipe.html">Découvrir l'équipe</a><a class="btn ghost" href="contact.html?objet=seance">Venir jouer avec nous</a></div></div></div>`)}
+        <div class="btnrow"><a class="btn" href="equipe.html">Découvrir l'équipe</a><a class="btn ghost" href="contact.html?objet=seance">Venir jouer avec nous</a></div></div></div>`)}`}
   ${sec(`<div class="duo">
       <a class="card link duo-fest${F&&F.couverture?" has-cover":""}" href="${F?artUrl("festival",F):"festivals.html"}"><div class="duo-in"><div class="duo-txt"><span class="hand">${NEXT||!F?"Prochaine table":"Dernière table"}</span>${F?`<h3 class="big">${esc(F.nom)}</h3><div class="meta">${F.date?`<span class="tag">${esc(F.date)}</span>`:""}${F.lieu?`<span class="tag">${esc(F.lieu)}</span>`:""}</div>${F.texte?`<p class="note">${esc(F.texte)}</p>`:""}`:`<h3 class="big">Annonce à venir</h3>`}</div>${F&&F.couverture?`<img class="duo-thumb" src="${esc(F.couverture)}" alt="Affiche de ${esc(F.nom)}" loading="lazy">`:""}</div><span class="go">${F?(F.retour&&!NEXT?"Lire le compte rendu →":"Lire l'article →"):"Tous nos festivals →"}</span></a>
       <a class="card link dark" href="evenement.html"><span class="hand">Notre projet</span><h3 class="big">${esc(E.titre)}</h3><div class="progress"><i style="width:${(k+1)*20}%"></i></div><p>Étape ${k+1} sur 5 : ${esc(ETAPES[k])}</p><span class="go">Suivre le projet →</span></a>

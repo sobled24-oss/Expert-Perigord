@@ -505,3 +505,6 @@ a.card:hover .fest-cta{filter:brightness(1.12)}
 .piliers.adn .hand{font-size:clamp(1.05rem,1.8vw,1.35rem);letter-spacing:.32em;color:var(--gold)}
 .piliers.adn .hand::before{display:none}
 .piliers.adn h2{font-size:clamp(1.05rem,1.9vw,1.45rem);max-width:40ch;color:#F1E9D8}
+.piliers.adn .adn-slogan{font-family:var(--f-head);color:var(--gold-hi);font-size:clamp(1rem,1.6vw,1.2rem);letter-spacing:.03em;max-width:46ch}
+.piliers.adn .meta{justify-content:center;margin-top:4px}
+.piliers.adn .btnrow{justify-content:center;margin-top:6px}
