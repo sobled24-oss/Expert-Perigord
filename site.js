@@ -274,7 +274,7 @@ function journee(){
   + sec(head("Au programme", "Ces jeux qu'on ne sort jamais… sauf ce jour-là", "Des jeux qui demandent un peu d'organisation : beaucoup de joueurs, plusieurs heures de partie. Inscrivez-vous, on réunit les tables.") + `<div class="jx-liste" id="jx-grille">${J.map(g=>jxLigne({nom:g.nom, l:g.l, img:g.img, places:g.places, n:g.inscrits, chez:g.apporte, info:g.note})).join("")}</div>
       <div id="jx-apportes-wrap" hidden><h3 class="jx-sous">Proposés par des joueurs <span>ils cherchent des partenaires, rejoignez leur table !</span></h3><div class="jx-liste" id="jx-apportes"></div></div>
       ${(()=>{ const CL = (E.classiques||[]).filter(Boolean).map(n=>{ const l = ludoDe(n); return l ? l.nom : n; }); return CL.length ? `<p class="jx-classiques-ligne">Et toujours quelques classiques dans nos sacs (${CL.slice(0,3).map(esc).join(", ")}…), à sortir selon les envies, sans réservation.</p>` : ""; })()}`, "sand")
-  + sec(`<div class="jx-form-wrap" id="inscription"><div><span class="hand">Inscription</span><h2>Réservez votre place</h2><p>Une inscription par groupe suffit. Vous recevrez une confirmation par e-mail.</p>
+  + sec(`<div class="jx-form-wrap" id="inscription"><div><span class="hand">Inscription</span><h2>Envie de venir ?</h2><p>Une inscription par groupe suffit. Vous recevrez une confirmation par e-mail.</p>
         <p class="jx-aide-g">Envie de donner un coup de main le jour J ? <a href="contact.html?objet=evenement">Écrivez-nous</a>.</p></div>
       <form class="form jx-form" id="jx-form">
         <div class="duo-ch"><label for="jx-nom">Prénom et nom<input id="jx-nom" name="nom" required maxlength="60" autocomplete="name"></label>
