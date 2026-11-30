@@ -399,9 +399,6 @@ content:
               - name: titre
                 label: Titre
                 type: string
-              - name: slogan
-                label: Slogan (phrase de conclusion)
-                type: string
               - name: texte
                 label: Texte
                 type: text
