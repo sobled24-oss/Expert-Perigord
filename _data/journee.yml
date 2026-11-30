@@ -18,7 +18,7 @@ horaires: 9 h – 23 h
 lieu: "À confirmer : Sainte-Radegonde ou Faux (Dordogne)"
 restauration: Repas du midi et du soir, snacks et boissons sur place (sur réservation).
 inscriptions: true
-script: https://script.google.com/macros/s/AKfycbw9OCSjBNYd4uEcGDkHVcG_746WVCfi2Ivj7vitnTi0H0TilBnueUBFocobM_mhG8pQmw/exec
+script: https://script.google.com/macros/s/AKfycbw5yVBLUEqTkMoVUjjI_b-93nmsTvsoj0yHWDq-Jm9gVoNKVqSKp1u-A25V7msZH8lcNA/exec
 inscrits: 0
 jeux:
   - nom: Le Trône de Fer
