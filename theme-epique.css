@@ -508,3 +508,4 @@ a.card:hover .fest-cta{filter:brightness(1.12)}
 .piliers.adn .adn-slogan{font-family:var(--f-head);color:var(--gold-hi);font-size:clamp(1rem,1.6vw,1.2rem);letter-spacing:.03em;max-width:46ch}
 .piliers.adn .meta{justify-content:center;margin-top:4px}
 .piliers.adn .btnrow{justify-content:center;margin-top:6px}
+.piliers.adn .adn-titre{margin:-4px 0 0;font-family:var(--f-head);font-size:clamp(1rem,1.5vw,1.15rem);letter-spacing:.14em;text-transform:uppercase;color:#CFC6B6}
