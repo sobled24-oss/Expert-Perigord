@@ -1,62 +1,71 @@
-# Page de la Journée des Experts. « publie: false » = page cachée (journee-test.html), la page Événement reste l'ancienne.
 publie: false
+presentation_titre: "Fonctionement "
+presentation: Nous proposons une liste de jeux, ceux qui sont souvent boudés par
+  leur temps de mise en place, par la complexité des règles ou le nombre de
+  joueurs. Une inscription est possible pour l'évènement ( même si ce n'est pas
+  obligatoire) mais elle nous permet de prévoir le nombre de repas et aussi de
+  pouvoir préparer le/les jeux qui vous fond de l'œil.
 titre: La Journée des Experts
-presentation_titre: Notre premier événement
-presentation: "Cette année, nous créons notre propre événement : une journée entière autour du jeu de société expert. L'occasion de réunir tous ceux qui aiment les gros jeux pour partager un moment convivial, faire de nouvelles rencontres et découvrir de nouveaux jeux. Et si l'aventure vous plaît, les prochaines éditions pourraient bien s'étendre sur tout un week-end !"
-texte: "Une journée entière pour les jeux qu'on ne sort jamais faute de joueurs : ce jeu qui se joue à 6, celui qui demande 5 heures, celui qui prend la poussière sur l'étagère… Le 22 mai, de 9 h à 23 h, on réunit les joueurs : vous n'avez plus qu'à venir jouer. Inscrivez-vous pour réserver votre place."
-etape: 2
+texte: "Une journée entière pour les jeux qu'on ne sort jamais faute de joueurs
+  : ce jeu qui se joue à 6, celui qui demande 5 heures, celui qui prend la
+  poussière sur l'étagère… Le 22 mai, de 9 h à 23 h, c'est l'occasion de réunir
+  tous ceux qui aiment les gros jeux pour partager un moment convivial, faire de
+  nouvelles rencontres, découvrir de nouveaux jeux. Et si l'aventure vous plaît,
+  les prochaines éditions pourraient bien s'étendre sur tout un week-end !"
+etape: "1"
 date: Samedi 22 mai 2027
 horaires: 9 h – 23 h
 lieu: "À confirmer : Sainte-Radegonde ou Faux (Dordogne)"
+restauration: Repas du midi et du soir, snacks et boissons sur place (sur réservation).
 inscriptions: true
+script: https://script.google.com/macros/s/AKfycbw9OCSjBNYd4uEcGDkHVcG_746WVCfi2Ivj7vitnTi0H0TilBnueUBFocobM_mhG8pQmw/exec
 inscrits: 0
-restauration: "Repas du midi et du soir, snacks et boissons sur place (sur réservation)."
 jeux:
   - nom: Le Trône de Fer
+    places: 6
+    apporte: Philou
     bgg: "103343"
-    places: 6
-    apporte: Philou
   - nom: "Dune: Imperium – Uprising"
-    bgg: "397598"
     places: 6
+    apporte: Thyl
     note: À 6 joueurs, en deux équipes de 3
-    apporte: Thyl
+    bgg: "397598"
   - nom: Cthulhu Wars
+    apporte: Thyl
     bgg: "139976"
-    apporte: Thyl
   - nom: Hybris
+    apporte: Philou
     bgg: "287871"
-    apporte: Philou
   - nom: Perseverance – Épisode 3
+    apporte: Philou
     bgg: "387849"
-    apporte: Philou
   - nom: Voidfall
+    apporte: Philou
     bgg: "337627"
-    apporte: Philou
   - nom: Sidereal Confluence
+    apporte: Thyl
     bgg: "202426"
-    apporte: Thyl
   - nom: SpaceCorp
+    apporte: Thyl
     bgg: "214029"
-    apporte: Thyl
   - nom: Hegemony
-    bgg: "321608"
     apporte: Philou
+    bgg: "321608"
   - nom: Clash of Cultures
+    apporte: Thyl
     bgg: "40765"
-    apporte: Thyl
   - nom: Euthia
+    apporte: Thyl
     bgg: "295785"
-    apporte: Thyl
   - nom: Mare Nostrum
+    apporte: Thyl
     bgg: "174785"
-    apporte: Thyl
   - nom: Root
-    bgg: "237182"
     apporte: Thyl
+    bgg: "237182"
   - nom: "Black Rose Wars: Renaissance"
-    bgg: "342444"
     apporte: Pat
+    bgg: "342444"
 classiques:
   - Terraforming Mars
   - Ark Nova
@@ -69,4 +78,3 @@ classiques:
 besoins: |-
   Des bénévoles pour expliquer les règles
   Des partenaires : boutiques, éditeurs, mairies
-script: "https://script.google.com/macros/s/AKfycbw9OCSjBNYd4uEcGDkHVcG_746WVCfi2Ivj7vitnTi0H0TilBnueUBFocobM_mhG8pQmw/exec"
