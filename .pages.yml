@@ -492,6 +492,12 @@ content:
             label: Publier la page (remplace la page Événement)
             type: boolean
             description: "Décoché : la page n'est visible qu'à l'adresse cachée jeu-experts-perigord.fr/journee-test.html (pour tester)."
+          - name: presentation_titre
+            label: Présentation (petit titre)
+            type: string
+          - name: presentation
+            label: Présentation de l'événement (sous le bandeau)
+            type: text
           - name: titre
             label: Titre du projet
             type: string

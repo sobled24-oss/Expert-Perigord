@@ -1,6 +1,8 @@
 # Page de la Journée des Experts. « publie: false » = page cachée (journee-test.html), la page Événement reste l'ancienne.
 publie: false
 titre: La Journée des Experts
+presentation_titre: Notre premier événement
+presentation: "Cette année, nous créons notre propre événement : une journée entière autour du jeu de société expert. L'occasion de réunir tous ceux qui aiment les gros jeux pour partager un moment convivial, faire de nouvelles rencontres et découvrir de nouveaux jeux. Et si l'aventure vous plaît, les prochaines éditions pourraient bien s'étendre sur tout un week-end !"
 texte: "Une journée entière pour les jeux qu'on ne sort jamais faute de joueurs : ce jeu qui se joue à 6, celui qui demande 5 heures, celui qui prend la poussière sur l'étagère… Le 22 mai, de 9 h à 23 h, on réunit les joueurs : vous n'avez plus qu'à venir jouer. Inscrivez-vous pour réserver votre place."
 etape: 2
 date: Samedi 22 mai 2027
