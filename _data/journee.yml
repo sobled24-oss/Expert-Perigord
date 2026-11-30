@@ -1,5 +1,5 @@
 # Page de la Journée des Experts. « publie: false » = page cachée (journee-test.html), la page Événement reste l'ancienne.
-publie: false
+publie: true
 titre: La Journée des Experts
 presentation_titre: Notre premier événement
 presentation: "Cette année, nous créons notre propre événement : une journée entière autour du jeu de société expert. L'occasion de réunir tous ceux qui aiment les gros jeux pour partager un moment convivial, faire de nouvelles rencontres et découvrir de nouveaux jeux. Et si l'aventure vous plaît, les prochaines éditions pourraient bien s'étendre sur tout un week-end !"

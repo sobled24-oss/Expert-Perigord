@@ -5,14 +5,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Notre festival de jeux experts en Périgord · Les Experts en Périgord</title>
-<meta name="description" content="Le projet d&#x27;événement 100 % jeux de société experts de l&#x27;association Les Experts en Périgord, en Dordogne : tables expliquées et parties longues.">
+<title>{% if site.data.journee.publie %}La Journée des Experts, {{ site.data.journee.date | default: "" | downcase }} · Les Experts en Périgord{% else %}Notre festival de jeux experts en Périgord · Les Experts en Périgord{% endif %}</title>
+<meta name="description" content="{% if site.data.journee.publie %}Une journée entière de jeux de société experts en Dordogne : {{ site.data.journee.date }}, {{ site.data.journee.horaires }}. Inscrivez-vous et choisissez vos jeux.{% else %}Le projet d&#x27;événement 100 % jeux de société experts de l&#x27;association Les Experts en Périgord, en Dordogne : tables expliquées et parties longues.{% endif %}">
 <link rel="canonical" href="{{ site.url }}/evenement.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Les Experts en Périgord">
-<meta property="og:title" content="Notre festival de jeux experts en Périgord · Les Experts en Périgord">
-<meta property="og:description" content="Le projet d&#x27;événement 100 % jeux de société experts de l&#x27;association Les Experts en Périgord, en Dordogne : tables expliquées et parties longues.">
+<meta property="og:title" content="{% if site.data.journee.publie %}La Journée des Experts, {{ site.data.journee.date | default: "" | downcase }} · Les Experts en Périgord{% else %}Notre festival de jeux experts en Périgord · Les Experts en Périgord{% endif %}">
+<meta property="og:description" content="{% if site.data.journee.publie %}Une journée entière de jeux de société experts en Dordogne : {{ site.data.journee.date }}, {{ site.data.journee.horaires }}. Inscrivez-vous et choisissez vos jeux.{% else %}Le projet d&#x27;événement 100 % jeux de société experts de l&#x27;association Les Experts en Périgord, en Dordogne : tables expliquées et parties longues.{% endif %}">
 <meta property="og:url" content="{{ site.url }}/evenement.html">
 <meta property="og:image" content="{{ site.url }}/images/banniere-1200.jpg">
 <meta name="twitter:card" content="summary_large_image">
