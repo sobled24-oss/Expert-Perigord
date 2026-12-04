@@ -4,7 +4,7 @@
   "Darnethil",
   "skkrohmagnon"
  ],
- "maj": "2026-12-03",
+ "maj": "2026-12-04",
  "jeux": [
   {
    "id": "73369",
@@ -219,6 +219,16 @@
    "poids": 3.92,
    "age": 12,
    "note_bgg": 7.64,
+   "extensions": [
+    {
+     "id": "204650",
+     "nom": "Alchemists: The King's Golem",
+     "proprietaires": [
+      "Pat"
+     ],
+     "url_bgg": "https://boardgamegeek.com/boardgame/204650"
+    }
+   ],
    "image": "images/ludotheque/161970.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/161970"
   },
@@ -4159,7 +4169,7 @@
    ],
    "poids": 3.44,
    "age": 14,
-   "note_bgg": 7.39,
+   "note_bgg": 7.37,
    "image": "images/ludotheque/471157.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/471157"
   },
@@ -4785,7 +4795,7 @@
    "proprietaires": [
     "Pat"
    ],
-   "poids": 1.94,
+   "poids": 1.95,
    "age": 10,
    "note_bgg": 7.8,
    "extensions": [
@@ -7031,7 +7041,7 @@
    ],
    "poids": 2.94,
    "age": 14,
-   "note_bgg": 7.69,
+   "note_bgg": 7.68,
    "extensions": [
     {
      "id": "320461",
