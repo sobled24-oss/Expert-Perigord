@@ -4,7 +4,7 @@
   "Darnethil",
   "skkrohmagnon"
  ],
- "maj": "2026-12-11",
+ "maj": "2026-12-12",
  "jeux": [
   {
    "id": "73369",
@@ -1419,7 +1419,7 @@
    "proprietaires": [
     "Pat"
    ],
-   "poids": 1.38,
+   "poids": 1.37,
    "age": 10,
    "note_bgg": 6.74,
    "image": "images/ludotheque/147151.jpg",
@@ -1489,7 +1489,7 @@
    ],
    "poids": 3.26,
    "age": 12,
-   "note_bgg": 7.12,
+   "note_bgg": 7.11,
    "extensions": [
     {
      "id": "40794",
@@ -2247,7 +2247,7 @@
    ],
    "poids": 3.51,
    "age": 14,
-   "note_bgg": 8.48,
+   "note_bgg": 8.49,
    "extensions": [
     {
      "id": "420493",
@@ -2519,7 +2519,7 @@
    ],
    "poids": 3.84,
    "age": 14,
-   "note_bgg": 7.98,
+   "note_bgg": 7.97,
    "image": "images/ludotheque/175155.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/175155"
   },
@@ -3210,7 +3210,7 @@
    ],
    "poids": 2.86,
    "age": 12,
-   "note_bgg": 7.98,
+   "note_bgg": 7.97,
    "image": "images/ludotheque/438018.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/438018"
   },
@@ -3767,7 +3767,7 @@
    ],
    "poids": 3.64,
    "age": 14,
-   "note_bgg": 8.45,
+   "note_bgg": 8.44,
    "image": "images/ludotheque/274471.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/274471"
   },
@@ -3931,7 +3931,7 @@
    ],
    "poids": 3.5,
    "age": 14,
-   "note_bgg": 8.12,
+   "note_bgg": 8.13,
    "image": "images/ludotheque/389094.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/389094"
   },
@@ -4263,7 +4263,7 @@
    "proprietaires": [
     "Philou"
    ],
-   "poids": 3.78,
+   "poids": 3.77,
    "age": 14,
    "note_bgg": 8.61,
    "image": "images/ludotheque/381248.jpg",
@@ -4962,7 +4962,7 @@
    ],
    "poids": 4.25,
    "age": 14,
-   "note_bgg": 7.86,
+   "note_bgg": 7.85,
    "image": "images/ludotheque/428099.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/428099"
   },
@@ -5268,7 +5268,7 @@
    "proprietaires": [
     "Tim"
    ],
-   "poids": 3.84,
+   "poids": 3.85,
    "age": 14,
    "note_bgg": 8.41,
    "image": "images/ludotheque/418059.jpg",
@@ -6224,7 +6224,7 @@
    ],
    "poids": 3.38,
    "age": 14,
-   "note_bgg": 8.02,
+   "note_bgg": 8.01,
    "extensions": [
     {
      "id": "274795",
@@ -7024,7 +7024,7 @@
    ],
    "poids": 4.37,
    "age": 14,
-   "note_bgg": 8.56,
+   "note_bgg": 8.55,
    "image": "images/ludotheque/233078.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/233078"
   },
