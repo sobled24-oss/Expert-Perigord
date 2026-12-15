@@ -4,7 +4,7 @@
   "Darnethil",
   "skkrohmagnon"
  ],
- "maj": "2026-12-14",
+ "maj": "2026-12-15",
  "jeux": [
   {
    "id": "73369",
@@ -700,7 +700,7 @@
    ],
    "poids": 3.0,
    "age": 14,
-   "note_bgg": 7.94,
+   "note_bgg": 7.95,
    "image": "images/ludotheque/452214.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/452214"
   },
@@ -717,7 +717,7 @@
    ],
    "poids": 2.91,
    "age": 14,
-   "note_bgg": 7.55,
+   "note_bgg": 7.56,
    "image": "images/ludotheque/395907.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/395907"
   },
@@ -1489,7 +1489,7 @@
    ],
    "poids": 3.26,
    "age": 12,
-   "note_bgg": 7.11,
+   "note_bgg": 7.12,
    "extensions": [
     {
      "id": "40794",
@@ -3193,7 +3193,7 @@
    ],
    "poids": 2.8,
    "age": 16,
-   "note_bgg": 7.51,
+   "note_bgg": 7.48,
    "image": "images/ludotheque/324405.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/324405"
   },
@@ -3929,9 +3929,9 @@
    "proprietaires": [
     "Pat"
    ],
-   "poids": 3.5,
+   "poids": 3.56,
    "age": 14,
-   "note_bgg": 8.13,
+   "note_bgg": 8.14,
    "image": "images/ludotheque/389094.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/389094"
   },
@@ -4169,7 +4169,7 @@
    ],
    "poids": 3.44,
    "age": 14,
-   "note_bgg": 7.42,
+   "note_bgg": 7.44,
    "image": "images/ludotheque/471157.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/471157"
   },
@@ -5141,7 +5141,7 @@
    ],
    "poids": 3.77,
    "age": 14,
-   "note_bgg": 8.54,
+   "note_bgg": 8.53,
    "image": "images/ludotheque/381246.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/381246"
   },
@@ -6748,7 +6748,7 @@
     "Pat",
     "Tim"
    ],
-   "poids": 3.34,
+   "poids": 3.33,
    "age": 18,
    "note_bgg": 7.75,
    "extensions": [
@@ -6971,9 +6971,9 @@
    "proprietaires": [
     "Philou"
    ],
-   "poids": 4.67,
+   "poids": 4.59,
    "age": 14,
-   "note_bgg": 8.83,
+   "note_bgg": 8.84,
    "image": "images/ludotheque/441548.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/441548"
   },
