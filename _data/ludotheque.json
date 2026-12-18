@@ -4,7 +4,7 @@
   "Darnethil",
   "skkrohmagnon"
  ],
- "maj": "2026-12-16",
+ "maj": "2026-12-18",
  "jeux": [
   {
    "id": "73369",
@@ -717,7 +717,7 @@
    ],
    "poids": 2.91,
    "age": 14,
-   "note_bgg": 7.56,
+   "note_bgg": 7.55,
    "image": "images/ludotheque/395907.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/395907"
   },
@@ -2101,7 +2101,7 @@
    ],
    "poids": 3.32,
    "age": 12,
-   "note_bgg": 7.6,
+   "note_bgg": 7.61,
    "extensions": [
     {
      "id": "323060",
@@ -2614,7 +2614,7 @@
    ],
    "poids": 3.99,
    "age": 14,
-   "note_bgg": 8.28,
+   "note_bgg": 8.27,
    "extensions": [
     {
      "id": "414976",
@@ -2865,7 +2865,7 @@
    "proprietaires": [
     "Pat"
    ],
-   "poids": 1.34,
+   "poids": 1.33,
    "age": 8,
    "note_bgg": 6.55,
    "image": "images/ludotheque/224272.jpg",
@@ -2969,7 +2969,7 @@
    ],
    "poids": 2.95,
    "age": 12,
-   "note_bgg": 7.04,
+   "note_bgg": 7.05,
    "image": "images/ludotheque/221.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/221"
   },
@@ -3536,7 +3536,7 @@
    ],
    "poids": 2.42,
    "age": 10,
-   "note_bgg": 6.24,
+   "note_bgg": 6.25,
    "image": "images/ludotheque/427260.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/427260"
   },
@@ -5698,7 +5698,7 @@
    ],
    "poids": 3.83,
    "age": 12,
-   "note_bgg": 4.43,
+   "note_bgg": 4.41,
    "image": "images/ludotheque/281647.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/281647"
   },
@@ -6529,7 +6529,7 @@
    ],
    "poids": 2.29,
    "age": 12,
-   "note_bgg": 6.32,
+   "note_bgg": 6.33,
    "image": "images/ludotheque/345925.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/345925"
   },
@@ -6604,7 +6604,7 @@
    "proprietaires": [
     "Philou"
    ],
-   "poids": 3.72,
+   "poids": 3.73,
    "age": 12,
    "note_bgg": 8.03,
    "image": "images/ludotheque/357873.jpg",
@@ -7301,7 +7301,7 @@
    ],
    "poids": 4.63,
    "age": 15,
-   "note_bgg": 8.5,
+   "note_bgg": 8.49,
    "image": "images/ludotheque/337627.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/337627"
   },
