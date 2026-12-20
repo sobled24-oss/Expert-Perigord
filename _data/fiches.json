@@ -223,7 +223,7 @@
    "duree_max": 120,
    "age": 14,
    "poids": 3.44,
-   "note_bgg": 7.45,
+   "note_bgg": 7.46,
    "mecaniques": [
     "Événements",
     "Déplacement sur grille",
@@ -261,7 +261,7 @@
    ],
    "editeur": "Deep Print Games",
    "url_bgg": "https://boardgamegeek.com/boardgame/400602",
-   "image": "images/fiches/400602.jpg"
+   "image": "images/ludotheque/400602.jpg"
   }
  }
 }

@@ -4,7 +4,7 @@
   "Darnethil",
   "skkrohmagnon"
  ],
- "maj": "2026-12-19",
+ "maj": "2026-12-20",
  "jeux": [
   {
    "id": "73369",
@@ -277,7 +277,7 @@
    "proprietaires": [
     "Philou"
    ],
-   "poids": 4.0,
+   "poids": 3.99,
    "age": 15,
    "note_bgg": 8.92,
    "image": "images/ludotheque/278292.jpg",
@@ -964,6 +964,23 @@
    "url_bgg": "https://boardgamegeek.com/boardgame/284665"
   },
   {
+   "id": "413246",
+   "nom": "Bomb Busters",
+   "annee": 2024,
+   "joueurs_min": 2,
+   "joueurs_max": 5,
+   "duree_min": 30,
+   "duree_max": 30,
+   "proprietaires": [
+    "Tim"
+   ],
+   "poids": 2.01,
+   "age": 10,
+   "note_bgg": 8.02,
+   "image": "images/ludotheque/413246.jpg",
+   "url_bgg": "https://boardgamegeek.com/boardgame/413246"
+  },
+  {
    "id": "343905",
    "nom": "Boonlake",
    "annee": 2021,
@@ -1212,6 +1229,23 @@
    "url_bgg": "https://boardgamegeek.com/boardgame/80934"
   },
   {
+   "id": "400602",
+   "nom": "Civolution",
+   "annee": 2024,
+   "joueurs_min": 1,
+   "joueurs_max": 4,
+   "duree_min": 90,
+   "duree_max": 180,
+   "proprietaires": [
+    "Tim"
+   ],
+   "poids": 4.27,
+   "age": 14,
+   "note_bgg": 8.16,
+   "image": "images/ludotheque/400602.jpg",
+   "url_bgg": "https://boardgamegeek.com/boardgame/400602"
+  },
+  {
    "id": "266507",
    "nom": "Clank! Legacy: Acquisitions Incorporated",
    "annee": 2019,
@@ -1404,7 +1438,7 @@
    ],
    "poids": 2.67,
    "age": 14,
-   "note_bgg": 6.29,
+   "note_bgg": 6.28,
    "image": "images/ludotheque/256883.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/256883"
   },
@@ -1424,6 +1458,23 @@
    "note_bgg": 6.74,
    "image": "images/ludotheque/147151.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/147151"
+  },
+  {
+   "id": "256916",
+   "nom": "Concordia Venus",
+   "annee": 2018,
+   "joueurs_min": 2,
+   "joueurs_max": 6,
+   "duree_min": 60,
+   "duree_max": 120,
+   "proprietaires": [
+    "Tim"
+   ],
+   "poids": 3.01,
+   "age": 12,
+   "note_bgg": 8.25,
+   "image": "images/ludotheque/256916.jpg",
+   "url_bgg": "https://boardgamegeek.com/boardgame/256916"
   },
   {
    "id": "276042",
@@ -2101,7 +2152,7 @@
    ],
    "poids": 3.32,
    "age": 12,
-   "note_bgg": 7.61,
+   "note_bgg": 7.6,
    "extensions": [
     {
      "id": "323060",
@@ -2614,7 +2665,7 @@
    ],
    "poids": 3.99,
    "age": 14,
-   "note_bgg": 8.27,
+   "note_bgg": 8.28,
    "extensions": [
     {
      "id": "414976",
@@ -3064,7 +3115,7 @@
    ],
    "poids": 3.67,
    "age": 13,
-   "note_bgg": 8.31,
+   "note_bgg": 8.3,
    "extensions": [
     {
      "id": "340233",
@@ -3279,7 +3330,7 @@
    ],
    "poids": 2.31,
    "age": 12,
-   "note_bgg": 7.45,
+   "note_bgg": 7.44,
    "image": "images/ludotheque/368046.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/368046"
   },
@@ -3931,7 +3982,7 @@
    ],
    "poids": 3.56,
    "age": 14,
-   "note_bgg": 8.15,
+   "note_bgg": 8.17,
    "image": "images/ludotheque/389094.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/389094"
   },
@@ -4169,7 +4220,7 @@
    ],
    "poids": 3.44,
    "age": 14,
-   "note_bgg": 7.45,
+   "note_bgg": 7.46,
    "image": "images/ludotheque/471157.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/471157"
   },
@@ -5425,7 +5476,7 @@
    ],
    "poids": 2.95,
    "age": 13,
-   "note_bgg": 8.27,
+   "note_bgg": 8.28,
    "image": "images/ludotheque/358320.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/358320"
   },
@@ -6837,7 +6888,7 @@
    ],
    "poids": 3.47,
    "age": 14,
-   "note_bgg": 7.71,
+   "note_bgg": 7.7,
    "image": "images/ludotheque/42.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/42"
   },
@@ -7409,7 +7460,8 @@
    "duree_min": 40,
    "duree_max": 80,
    "proprietaires": [
-    "Pat"
+    "Pat",
+    "Tim"
    ],
    "poids": 3.03,
    "age": 14,
