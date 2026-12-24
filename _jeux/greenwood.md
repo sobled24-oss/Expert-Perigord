@@ -1,6 +1,7 @@
 ---
 title: Greenwood
 date: 2026-12-24
+verdict: coeur
 redacteur: Philou
 resume: "L'un des derniers jeux de Super Meeple, qui mêle pose de cartes et pose d'ouvriers, avec 7 peuples tous différents. Très rejouable, plutôt court pour un jeu expert, et très bon à 2."
 couverture: images/ludotheque/469383.jpg
