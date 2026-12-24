@@ -238,7 +238,7 @@ nav.menu a.cta[aria-current="page"]{background:var(--blue-dark);color:#fff}
 .burger b{font-weight:800}
 
 /* En-tête des pages intérieures : bande photo issue de la bannière */
-.page-hero{position:relative;color:#fff;background:var(--wood) url("images/banniere-1200.jpg") var(--pos,50%) 70%/cover no-repeat;isolation:isolate}
+.page-hero{position:relative;color:#fff;background:var(--wood) url("images/banniere-1200.jpg?v=3") var(--pos,50%) 70%/cover no-repeat;isolation:isolate}
 .page-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,22,16,.92),rgba(30,22,16,.72) 55%,rgba(30,22,16,.45));z-index:-1}
 .page-hero .wrap{padding-block:72px 64px;display:grid;gap:10px}
 .page-hero .hand{color:var(--meeple-y)}
