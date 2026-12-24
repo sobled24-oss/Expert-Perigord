@@ -31,23 +31,20 @@ jeux:
   table: permanence
   bgg: '429863'
   accroche: >-
-    À la tête d'un clan de nains, reconquérez votre cité au cœur de la montagne :
-    déblayez les tunnels, trouvez des trésors, chassez les monstres et rebâtissez
-    les grandes salles. Un jeu de gestion dense et plein de combos, signé Germán P.
-    Millán.
+    À la tête d'un clan de nains, creusez, transportez, bâtissez et combattez pour
+    reprendre votre montagne aux gobelins, aux orcs et aux trolls. Pose d'ouvriers,
+    développement et construction, avec une vraie montée en puissance.
   points: >-
-    Choisissez vos actions avec vos quatre nains, qui gagnent en force au fil de la
-    partie.
+    Placez vos nains pour creuser, transporter, bâtir et combattre.
 
 
-    Creusez les galeries, récupérez gemmes et reliques, et capturez les monstres tapis
-    dans la montagne.
+    Vos nains gagnent en force et vos outils s'améliorent au fil de la partie.
 
 
-    Construisez bâtiments et monuments, et contrôlez les quartiers de la cité.
+    Plusieurs façons de marquer, de beaux combos d'actions et des combats sans hasard.
 
 
-    Trois ères, chacune conclue par un conseil : le clan le plus glorieux l'emporte.
+    Seulement 12 tours chacun : chaque choix compte. Environ 1 h 40.
 - nom: Near
   table: permanence
   accroche: >-
