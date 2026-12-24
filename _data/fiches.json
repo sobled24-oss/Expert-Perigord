@@ -1,5 +1,14 @@
 {
  "festivals": {
+  "moyenajeu": {
+   "Greenwood": "469383",
+   "Covenant": "429863",
+   "Near": "471157",
+   "Life of the Amazonia": "368305",
+   "The Castles of Burgundy": "363622",
+   "Nippon: Zaibatsu": "434367",
+   "Wondrous Creatures": "400366"
+  },
   "perijeux": {
    "Life of the Amazonia": "368305",
    "Wondrous Créatures": "400366",
@@ -14,6 +23,79 @@
   }
  },
  "jeux": {
+  "469383": {
+   "id": "469383",
+   "nom_bgg": "Greenwood",
+   "annee": 2026,
+   "joueurs_min": 1,
+   "joueurs_max": 4,
+   "duree_min": 40,
+   "duree_max": 160,
+   "age": 14,
+   "poids": 3.31,
+   "note_bgg": 7.92,
+   "mecaniques": [
+    "Livraisons",
+    "Pouvoirs asymétriques",
+    "Placement d'ouvriers"
+   ],
+   "auteurs": [
+    "Christos Giannakoulas",
+    "Manolis Zachariadis"
+   ],
+   "editeur": "Feuerland Spiele",
+   "url_bgg": "https://boardgamegeek.com/boardgame/469383",
+   "image": "images/ludotheque/469383.jpg"
+  },
+  "429863": {
+   "id": "429863",
+   "nom_bgg": "Covenant",
+   "annee": 2025,
+   "joueurs_min": 1,
+   "joueurs_max": 4,
+   "duree_min": 100,
+   "duree_max": 100,
+   "age": 14,
+   "poids": 3.77,
+   "note_bgg": 7.64,
+   "mecaniques": [
+    "Points d'action",
+    "Collection",
+    "Jouable en solo",
+    "Placement d'ouvriers"
+   ],
+   "auteurs": [
+    "Germán P. Millán"
+   ],
+   "editeur": "Devir",
+   "url_bgg": "https://boardgamegeek.com/boardgame/429863",
+   "image": "images/ludotheque/429863.jpg"
+  },
+  "471157": {
+   "id": "471157",
+   "nom_bgg": "Near: Echoes of Civilizations",
+   "annee": 2026,
+   "joueurs_min": 2,
+   "joueurs_max": 4,
+   "duree_min": 60,
+   "duree_max": 120,
+   "age": 14,
+   "poids": 3.44,
+   "note_bgg": 7.49,
+   "mecaniques": [
+    "Événements",
+    "Déplacement sur grille",
+    "Gestion de main",
+    "Plateau hexagonal",
+    "Cartes à usages multiples"
+   ],
+   "auteurs": [
+    "Matthieu Podevin"
+   ],
+   "editeur": "La Boîte de Jeu",
+   "url_bgg": "https://boardgamegeek.com/boardgame/471157",
+   "image": "images/ludotheque/471157.jpg"
+  },
   "368305": {
    "id": "368305",
    "nom_bgg": "Life of the Amazonia",
@@ -38,6 +120,57 @@
    "editeur": "Bad Comet",
    "url_bgg": "https://boardgamegeek.com/boardgame/368305",
    "image": "images/fiches/368305.jpg"
+  },
+  "363622": {
+   "id": "363622",
+   "nom_bgg": "The Castles of Burgundy: Special Edition",
+   "annee": 2023,
+   "joueurs_min": 1,
+   "joueurs_max": 4,
+   "duree_min": 70,
+   "duree_max": 120,
+   "age": 12,
+   "poids": 2.82,
+   "note_bgg": 9.14,
+   "mecaniques": [
+    "Lancer de dés",
+    "Bonus de fin de partie",
+    "Déplacement sur grille",
+    "Plateau hexagonal",
+    "Collection"
+   ],
+   "auteurs": [
+    "Stefan Feld"
+   ],
+   "editeur": "alea",
+   "url_bgg": "https://boardgamegeek.com/boardgame/363622",
+   "image": "images/ludotheque/363622.jpg"
+  },
+  "434367": {
+   "id": "434367",
+   "nom_bgg": "Nippon: Zaibatsu",
+   "annee": 2026,
+   "joueurs_min": 1,
+   "joueurs_max": 4,
+   "duree_min": 60,
+   "duree_max": 120,
+   "age": 15,
+   "poids": 3.61,
+   "note_bgg": 8.47,
+   "mecaniques": [
+    "Majorité",
+    "Contrats",
+    "Bonus de fin de partie",
+    "Revenus",
+    "Draft ouvert"
+   ],
+   "auteurs": [
+    "Nuno Bizarro Sentieiro",
+    "Paulo Soledade"
+   ],
+   "editeur": "CrowD Games",
+   "url_bgg": "https://boardgamegeek.com/boardgame/434367",
+   "image": "images/ludotheque/434367.jpg"
   },
   "400366": {
    "id": "400366",
@@ -212,31 +345,6 @@
    "editeur": "Ludus Magnus Studio",
    "url_bgg": "https://boardgamegeek.com/boardgame/239942",
    "image": "images/ludotheque/239942.jpg"
-  },
-  "471157": {
-   "id": "471157",
-   "nom_bgg": "Near: Echoes of Civilizations",
-   "annee": 2026,
-   "joueurs_min": 2,
-   "joueurs_max": 4,
-   "duree_min": 60,
-   "duree_max": 120,
-   "age": 14,
-   "poids": 3.44,
-   "note_bgg": 7.49,
-   "mecaniques": [
-    "Événements",
-    "Déplacement sur grille",
-    "Gestion de main",
-    "Plateau hexagonal",
-    "Cartes à usages multiples"
-   ],
-   "auteurs": [
-    "Matthieu Podevin"
-   ],
-   "editeur": "La Boîte de Jeu",
-   "url_bgg": "https://boardgamegeek.com/boardgame/471157",
-   "image": "images/ludotheque/471157.jpg"
   },
   "400602": {
    "id": "400602",
