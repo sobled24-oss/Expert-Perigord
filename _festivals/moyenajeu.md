@@ -11,22 +11,22 @@ jeux:
   table: permanence
   bgg: '469383'
   accroche: >-
-    Esprits primordiaux de la forêt, vous menez une communauté de compagnons issus
-    de différents clans pour libérer les créatures mystiques et sauver Greenwood.
-    Une toute nouvelle stratégie féerique, où il faut surveiller ses adversaires pour
-    adapter son plan.
+    Le dernier Super Meeple mêle pose de cartes et placement d'ouvriers, avec sept
+    peuples aux pouvoirs bien différents. Rejouable à souhait, et étonnamment court
+    pour un jeu expert.
   points: >-
-    Rassemblez des compagnons venus de différents clans pour former votre communauté.
+    Posez des cartes et placez vos ouvriers : deux mécaniques qui se répondent.
 
 
-    Libérez les créatures mystiques de la forêt pour sauver Greenwood.
+    Choisissez l'un des sept peuples, chacun avec sa propre façon de jouer.
 
 
-    En jeu avancé, chaque clan apporte une règle spéciale, utilisable par tous les
-    joueurs tant que ce clan est en jeu.
+    Plusieurs manières de marquer et des combos d'actions à trouver, sans effet boule
+    de neige.
 
 
-    La partie se joue en trois manches : observez les autres et adaptez votre stratégie.
+    Environ 1 h à 2 joueurs, 1 h 30 à 3, 2 h à 2 h 30 à 4 : et il tourne très bien
+    à deux.
 - nom: Covenant
   table: permanence
   bgg: '429863'
