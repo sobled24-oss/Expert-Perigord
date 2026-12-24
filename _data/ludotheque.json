@@ -4,7 +4,7 @@
   "Darnethil",
   "skkrohmagnon"
  ],
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
  "jeux": [
   {
    "id": "73369",
@@ -1409,7 +1409,7 @@
    "proprietaires": [
     "Tim"
    ],
-   "poids": 1.83,
+   "poids": 1.84,
    "age": 10,
    "note_bgg": 7.1,
    "extensions": [
@@ -1509,6 +1509,23 @@
    "note_bgg": 5.29,
    "image": "images/ludotheque/1190.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/1190"
+  },
+  {
+   "id": "429863",
+   "nom": "Covenant",
+   "annee": 2025,
+   "joueurs_min": 1,
+   "joueurs_max": 4,
+   "duree_min": 100,
+   "duree_max": 100,
+   "proprietaires": [
+    "Philou"
+   ],
+   "poids": 3.77,
+   "age": 14,
+   "note_bgg": 7.64,
+   "image": "images/ludotheque/429863.jpg",
+   "url_bgg": "https://boardgamegeek.com/boardgame/429863"
   },
   {
    "id": "139976",
@@ -1765,7 +1782,7 @@
    ],
    "poids": 1.91,
    "age": 10,
-   "note_bgg": 6.77,
+   "note_bgg": 6.78,
    "image": "images/ludotheque/15173.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/15173"
   },
@@ -2872,6 +2889,23 @@
    "url_bgg": "https://boardgamegeek.com/boardgame/193738"
   },
   {
+   "id": "469383",
+   "nom": "Greenwood",
+   "annee": 2026,
+   "joueurs_min": 1,
+   "joueurs_max": 4,
+   "duree_min": 40,
+   "duree_max": 160,
+   "proprietaires": [
+    "Philou"
+   ],
+   "poids": 3.31,
+   "age": 14,
+   "note_bgg": 7.92,
+   "image": "images/ludotheque/469383.jpg",
+   "url_bgg": "https://boardgamegeek.com/boardgame/469383"
+  },
+  {
    "id": "43015",
    "nom": "Hansa Teutonica",
    "annee": 2009,
@@ -3870,7 +3904,7 @@
    ],
    "poids": 2.99,
    "age": 14,
-   "note_bgg": 7.51,
+   "note_bgg": 7.5,
    "image": "images/ludotheque/174785.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/174785"
   },
@@ -3982,7 +4016,7 @@
    ],
    "poids": 3.5,
    "age": 14,
-   "note_bgg": 8.18,
+   "note_bgg": 8.16,
    "image": "images/ludotheque/389094.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/389094"
   },
@@ -4406,6 +4440,23 @@
    "url_bgg": "https://boardgamegeek.com/boardgame/280897"
   },
   {
+   "id": "434367",
+   "nom": "Nippon: Zaibatsu",
+   "annee": 2026,
+   "joueurs_min": 1,
+   "joueurs_max": 4,
+   "duree_min": 60,
+   "duree_max": 120,
+   "proprietaires": [
+    "Philou"
+   ],
+   "poids": 3.61,
+   "age": 15,
+   "note_bgg": 8.47,
+   "image": "images/ludotheque/434367.jpg",
+   "url_bgg": "https://boardgamegeek.com/boardgame/434367"
+  },
+  {
    "id": "116858",
    "nom": "Noah",
    "annee": 2012,
@@ -4787,7 +4838,7 @@
    ],
    "poids": 4.23,
    "age": 14,
-   "note_bgg": 7.66,
+   "note_bgg": 7.65,
    "extensions": [
     {
      "id": "454444",
@@ -5013,7 +5064,7 @@
    ],
    "poids": 4.25,
    "age": 14,
-   "note_bgg": 7.85,
+   "note_bgg": 7.84,
    "image": "images/ludotheque/428099.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/428099"
   },
@@ -5209,7 +5260,7 @@
    ],
    "poids": 2.85,
    "age": 12,
-   "note_bgg": 7.63,
+   "note_bgg": 7.64,
    "image": "images/ludotheque/441696.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/441696"
   },
@@ -5561,7 +5612,7 @@
    ],
    "poids": 1.86,
    "age": 10,
-   "note_bgg": 6.19,
+   "note_bgg": 6.2,
    "image": "images/ludotheque/192286.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/192286"
   },
@@ -5766,7 +5817,7 @@
    ],
    "poids": 3.41,
    "age": 13,
-   "note_bgg": 8.01,
+   "note_bgg": 7.98,
    "extensions": [
     {
      "id": "402017",
@@ -6505,6 +6556,23 @@
    "note_bgg": 6.47,
    "image": "images/ludotheque/144553.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/144553"
+  },
+  {
+   "id": "363622",
+   "nom": "The Castles of Burgundy: Special Edition",
+   "annee": 2023,
+   "joueurs_min": 1,
+   "joueurs_max": 4,
+   "duree_min": 70,
+   "duree_max": 120,
+   "proprietaires": [
+    "Philou"
+   ],
+   "poids": 2.82,
+   "age": 12,
+   "note_bgg": 9.14,
+   "image": "images/ludotheque/363622.jpg",
+   "url_bgg": "https://boardgamegeek.com/boardgame/363622"
   },
   {
    "id": "129351",
@@ -7420,7 +7488,7 @@
    ],
    "poids": 2.85,
    "age": 14,
-   "note_bgg": 7.6,
+   "note_bgg": 7.59,
    "image": "images/ludotheque/232405.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/232405"
   },
