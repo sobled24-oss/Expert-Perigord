@@ -81,7 +81,7 @@
    "duree_max": 120,
    "age": 14,
    "poids": 3.44,
-   "note_bgg": 7.49,
+   "note_bgg": 7.48,
    "mecaniques": [
     "Événements",
     "Déplacement sur grille",
@@ -155,7 +155,7 @@
    "duree_min": 60,
    "duree_max": 120,
    "age": 15,
-   "poids": 3.61,
+   "poids": 3.62,
    "note_bgg": 8.47,
    "mecaniques": [
     "Majorité",
