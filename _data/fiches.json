@@ -32,12 +32,14 @@
    "duree_min": 40,
    "duree_max": 160,
    "age": 14,
-   "poids": 3.31,
-   "note_bgg": 7.92,
+   "poids": 3.32,
+   "note_bgg": 7.93,
    "mecaniques": [
+    "Événements",
+    "Gestion de main",
+    "Cartes à usages multiples",
     "Livraisons",
-    "Pouvoirs asymétriques",
-    "Placement d'ouvriers"
+    "Pose de tuiles"
    ],
    "auteurs": [
     "Christos Giannakoulas",
@@ -56,8 +58,8 @@
    "duree_min": 100,
    "duree_max": 100,
    "age": 14,
-   "poids": 3.77,
-   "note_bgg": 7.64,
+   "poids": 3.76,
+   "note_bgg": 7.63,
    "mecaniques": [
     "Points d'action",
     "Collection",
@@ -81,7 +83,7 @@
    "duree_max": 120,
    "age": 14,
    "poids": 3.44,
-   "note_bgg": 7.49,
+   "note_bgg": 7.5,
    "mecaniques": [
     "Événements",
     "Déplacement sur grille",
