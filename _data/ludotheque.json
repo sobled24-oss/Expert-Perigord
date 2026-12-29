@@ -4,7 +4,7 @@
   "Darnethil",
   "skkrohmagnon"
  ],
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "jeux": [
   {
    "id": "73369",
@@ -156,7 +156,7 @@
    ],
    "poids": 2.74,
    "age": 12,
-   "note_bgg": 6.68,
+   "note_bgg": 6.69,
    "image": "images/ludotheque/254110.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/254110"
   },
@@ -734,7 +734,7 @@
    ],
    "poids": 3.0,
    "age": 14,
-   "note_bgg": 7.45,
+   "note_bgg": 7.46,
    "image": "images/ludotheque/430702.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/430702"
   },
@@ -751,7 +751,7 @@
    ],
    "poids": 3.75,
    "age": 14,
-   "note_bgg": 8.36,
+   "note_bgg": 8.35,
    "extensions": [
     {
      "id": "412687",
@@ -1112,7 +1112,7 @@
    ],
    "poids": 1.74,
    "age": 10,
-   "note_bgg": 7.67,
+   "note_bgg": 7.68,
    "image": "images/ludotheque/416851.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/416851"
   },
@@ -2899,9 +2899,9 @@
    "proprietaires": [
     "Philou"
    ],
-   "poids": 3.32,
+   "poids": 3.31,
    "age": 14,
-   "note_bgg": 7.93,
+   "note_bgg": 7.92,
    "image": "images/ludotheque/469383.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/469383"
   },
@@ -3904,7 +3904,7 @@
    ],
    "poids": 2.99,
    "age": 14,
-   "note_bgg": 7.51,
+   "note_bgg": 7.5,
    "image": "images/ludotheque/174785.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/174785"
   },
@@ -5629,7 +5629,7 @@
    ],
    "poids": 1.25,
    "age": 8,
-   "note_bgg": 6.91,
+   "note_bgg": 6.92,
    "image": "images/ludotheque/411255.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/411255"
   },
@@ -6282,7 +6282,7 @@
    ],
    "poids": 3.28,
    "age": 14,
-   "note_bgg": 8.58,
+   "note_bgg": 8.59,
    "extensions": [
     {
      "id": "371622",
@@ -6956,7 +6956,7 @@
    ],
    "poids": 3.47,
    "age": 14,
-   "note_bgg": 7.7,
+   "note_bgg": 7.71,
    "image": "images/ludotheque/42.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/42"
   },
