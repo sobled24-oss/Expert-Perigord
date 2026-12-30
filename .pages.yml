@@ -80,7 +80,6 @@ content:
         label: Image de couverture
         description: "Facultatif : laissée vide, c'est la boîte du jeu de BoardGameGeek qui s'affiche (si le numéro BGG est rempli)."
         type: image
-        description: Facultatif. Sinon, une couverture colorée est générée.
       - name: bgg
         label: Numéro BoardGameGeek (facultatif)
         type: string
