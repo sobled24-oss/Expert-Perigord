@@ -8,7 +8,9 @@
    "The Castles of Burgundy": "363622",
    "Nippon: Zaibatsu": "434367",
    "Wondrous Creatures": "400366",
-   "The Old King's Crown": "357873"
+   "The Old King's Crown": "357873",
+   "Nemesis: Retaliation": "381248",
+   "SETI": "418059"
   },
   "perijeux": {
    "Life of the Amazonia": "368305",
@@ -225,6 +227,56 @@
    "url_bgg": "https://boardgamegeek.com/boardgame/357873",
    "image": "images/ludotheque/357873.jpg"
   },
+  "381248": {
+   "id": "381248",
+   "nom_bgg": "Nemesis: Retaliation",
+   "annee": 2025,
+   "joueurs_min": 1,
+   "joueurs_max": 5,
+   "duree_min": 120,
+   "duree_max": 180,
+   "age": 14,
+   "poids": 3.74,
+   "note_bgg": 8.61,
+   "mecaniques": [
+    "Coopératif",
+    "Lancer de dés",
+    "Rôles cachés",
+    "Plateau modulable",
+    "Élimination"
+   ],
+   "auteurs": [
+    "Adam Kwapiński"
+   ],
+   "editeur": "Awaken Realms",
+   "url_bgg": "https://boardgamegeek.com/boardgame/381248",
+   "image": "images/ludotheque/381248.jpg"
+  },
+  "418059": {
+   "id": "418059",
+   "nom_bgg": "SETI: Search for Extraterrestrial Intelligence",
+   "annee": 2024,
+   "joueurs_min": 1,
+   "joueurs_max": 4,
+   "duree_min": 40,
+   "duree_max": 160,
+   "age": 14,
+   "poids": 3.85,
+   "note_bgg": 8.41,
+   "mecaniques": [
+    "Majorité",
+    "Bonus de fin de partie",
+    "Revenus",
+    "Cartes à usages multiples",
+    "Ressources pour se déplacer"
+   ],
+   "auteurs": [
+    "Tomáš Holek"
+   ],
+   "editeur": "Czech Games Edition (CGE)",
+   "url_bgg": "https://boardgamegeek.com/boardgame/418059",
+   "image": "images/ludotheque/418059.jpg"
+  },
   "441696": {
    "id": "441696",
    "nom_bgg": "Sanctuary",
@@ -299,31 +351,6 @@
    "editeur": "Dire Wolf",
    "url_bgg": "https://boardgamegeek.com/boardgame/316554",
    "image": "images/ludotheque/316554.jpg"
-  },
-  "418059": {
-   "id": "418059",
-   "nom_bgg": "SETI: Search for Extraterrestrial Intelligence",
-   "annee": 2024,
-   "joueurs_min": 1,
-   "joueurs_max": 4,
-   "duree_min": 40,
-   "duree_max": 160,
-   "age": 14,
-   "poids": 3.85,
-   "note_bgg": 8.41,
-   "mecaniques": [
-    "Majorité",
-    "Bonus de fin de partie",
-    "Revenus",
-    "Cartes à usages multiples",
-    "Ressources pour se déplacer"
-   ],
-   "auteurs": [
-    "Tomáš Holek"
-   ],
-   "editeur": "Czech Games Edition (CGE)",
-   "url_bgg": "https://boardgamegeek.com/boardgame/418059",
-   "image": "images/ludotheque/418059.jpg"
   },
   "375459": {
    "id": "375459",
