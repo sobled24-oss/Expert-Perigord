@@ -200,8 +200,8 @@ jeux:
     accroche: >-
       À la tête d'un institut scientifique, partez à la recherche d'une vie
       extraterrestre : scrutez le ciel, envoyez des sondes dans le système
-      solaire et soyez les premiers à percer le mystère. Un grand jeu expert
-      de cartes et de gestion, au thème remarquable.
+      solaire et soyez les premiers à percer le mystère. Un grand jeu expert de
+      cartes et de gestion, au thème remarquable.
     points: >-
       Lancez des sondes et faites-les voyager vers les planètes pour les
       étudier.
@@ -231,6 +231,6 @@ Cela donnerai par exemple:
 
 Samedi : **Greenwood**, **Covenant**, old king's crown et **Life of the Amazonia**
 
-**Dimanche : Nippon: Zaibatsu, Life of the Amazonia, Near, Chateaux de bourgogne**
+**Dimanche : Nippon: Zaibatsu, Life of the Amazonia, Near, Seti**
 
 Envie d'un autre jeu ? Jetez un œil à notre [ludothèque](/ludotheque.html) et demandez-nous ce qui vous fait plaisir.
