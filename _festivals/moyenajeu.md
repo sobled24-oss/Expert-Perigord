@@ -195,13 +195,35 @@ jeux:
 
       Une partie pleine de tension et de rebondissements, très narrative.
     bgg: "381248"
+  - nom: SETI
+    table: demande
+    accroche: >-
+      À la tête d'un institut scientifique, partez à la recherche d'une vie
+      extraterrestre : scrutez le ciel, envoyez des sondes dans le système
+      solaire et soyez les premiers à percer le mystère. Un grand jeu expert
+      de cartes et de gestion, au thème remarquable.
+    points: >-
+      Lancez des sondes et faites-les voyager vers les planètes pour les
+      étudier.
+
+
+      Pointez vos télescopes sur le ciel et analysez les signaux captés.
+
+
+      Développez de nouvelles technologies pour avancer plus vite que vos
+      rivaux.
+
+
+      Découvrez peu à peu les espèces extraterrestres : elles changent les
+      règles en cours de partie.
+    bgg: "418059"
 couverture: images/uploads/sarlat-2027.jpg
 ---
 Pour la deuxième année, nous animerons un espace dédié aux jeux experts pendant tout le festival.
 
 4 Tables seront a notre disposition, Nous amenerons ces jeux :
 
-**Greenwood**, **Covenant**, old king's crown et **Life of the Amazonia**,  **Nippon: Zaibatsu,  Near**, wondrous créatures et **Nemesis: Retaliation**, 
+**Greenwood**, **Covenant**, old king's crown et **Life of the Amazonia**,  **Nippon: Zaibatsu,  Near**, wondrous créatures, **Nemesis: Retaliation** et **SETI**, 
 
 il est probable que nous animerons un Set de jeux le samedi et un autre le dimache.
 
