@@ -187,6 +187,6 @@ Cela donnerai par exemple:
 
 Samedi : **Greenwood**, **Covenant**, old king's crown et **Life of the Amazonia**
 
-**Dimanche : Nippon: Zaibatsu, Life of the Amazonia, Near** 
+**Dimanche : Nippon: Zaibatsu, Life of the Amazonia, Near, Chateaux de bourgogne**
 
 Envie d'un autre jeu ? Jetez un œil à notre [ludothèque](/ludotheque.html) et demandez-nous ce qui vous fait plaisir.
