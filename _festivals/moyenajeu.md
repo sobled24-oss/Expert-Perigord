@@ -225,7 +225,7 @@ Pour la deuxième année, nous animerons un espace dédié aux jeux experts pend
 
 **Greenwood, Covenant, old king's crown et Life of the Amazonia,  Nippon: Zaibatsu,  Near, wondrous créatures, Nemesis: Retaliation et SETI**. 
 
-il est probable que nous animerons un Set de jeux le samedi et un autre le dimache.
+Les tables animées :un Set de jeux le samedi et un autre le dimanche.
 
 Cela donnerai par exemple: 
 
