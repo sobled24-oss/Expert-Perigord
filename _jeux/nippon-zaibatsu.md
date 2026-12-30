@@ -14,6 +14,8 @@ poids: 3.61
 
 Nippon: Zaibatsu est un jeu de placement, ou plutôt de déplacement d'ouvriers, en pleine industrialisation du Japon. La couleur des meeples que l'on récupère y a une importance capitale : c'est elle qui détermine le coût de ces ouvriers lors de la phase de revenus.
 
+Les règles sont simples : elles s'expliquent en 15 à 20 minutes à n'importe quel joueur habitué au placement d'ouvriers. En revanche, derrière cette simplicité se cache une grande profondeur de réflexion.
+
 Des choix cornéliens se posent alors à chaque tour : faire l'action qui nous semble la plus opportune sur le moment, ou bien gérer ses économies et se rabattre sur une action plus « raisonnable » ?
 
 Enfin, le décompte des majorités dans chaque zone est beaucoup plus « méchant » qu'il n'y paraît, et le choix de vos industries est capital pour être performant dans le contrôle de territoire.
