@@ -173,13 +173,35 @@ jeux:
       possède le plus d'influence au terme d'un nombre déterminé de manches est
       déclaré vainqueur.
     bgg: "357873"
+  - nom: "Nemesis: Retaliation"
+    table: demande
+    accroche: >-
+      Le dernier volet de la trilogie Nemesis : cette fois, vous êtes une
+      escouade de Marines envoyée riposter au cœur d'un complexe ravagé par les
+      Intrus. Science-fiction, horreur et action, avec des coéquipiers qui
+      pourraient bien vous trahir pour s'en sortir.
+    points: >-
+      Explorez le complexe salle par salle, sans savoir ce qui vous attend
+      derrière la porte suivante.
+
+
+      Combattez les Intrus avec vos armes et votre équipement… sans gaspiller
+      vos munitions.
+
+
+      Semi-coopératif : l'entraide est vitale, mais chacun doit remplir son
+      objectif secret pour gagner.
+
+
+      Une partie pleine de tension et de rebondissements, très narrative.
+    bgg: "381248"
 couverture: images/uploads/sarlat-2027.jpg
 ---
 Pour la deuxième année, nous animerons un espace dédié aux jeux experts pendant tout le festival.
 
 4 Tables seront a notre disposition, Nous amenerons ces jeux :
 
-**Greenwood**, **Covenant**, old king's crown et **Life of the Amazonia**,  **Nippon: Zaibatsu,  Near** et wondrous créatures, 
+**Greenwood**, **Covenant**, old king's crown et **Life of the Amazonia**,  **Nippon: Zaibatsu,  Near**, wondrous créatures et **Nemesis: Retaliation**, 
 
 il est probable que nous animerons un Set de jeux le samedi et un autre le dimache.
 
