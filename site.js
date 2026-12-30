@@ -71,8 +71,9 @@ function aVenir(){ return C.festivals.filter(f=>f.debut && finDe(f) >= AUJ).sort
 function passes(){ return C.festivals.filter(f=>!f.debut || finDe(f) < AUJ).sort((a,b)=>(a.debut||"")<(b.debut||"")?1:-1); }
 function artUrl(type, x){ return x.url ? String(x.url).replace(/^\//,"") : `${type==="festival"?"festivals":"jeux"}/${encodeURIComponent(idOf(x))}/`; }
 function gameCover(t){
-  return t.couverture
-    ? `<div class="cover photo-cover"><img src="${esc(t.couverture)}" alt="" loading="lazy"><h3>${esc(t.jeu)}</h3></div>`
+  const cov = t.couverture || ((t.bgg && LUDO.find(j=>String(j.id)===String(t.bgg).trim())) || {}).image;
+  return cov
+    ? `<div class="cover photo-cover"><img src="${esc(cov)}" alt="" loading="lazy"><h3>${esc(t.jeu)}</h3></div>`
     : `<div class="cover" style="--h:${hueOf(t.jeu)}"><span class="mono" aria-hidden="true">${esc(String(t.jeu||"?").slice(0,2))}</span><h3>${esc(t.jeu)}</h3></div>`;
 }
 function gameCard(t){

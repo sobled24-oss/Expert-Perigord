@@ -78,6 +78,7 @@ content:
         type: rich-text
       - name: couverture
         label: Image de couverture
+        description: "Facultatif : laissée vide, c'est la boîte du jeu de BoardGameGeek qui s'affiche (si le numéro BGG est rempli)."
         type: image
         description: Facultatif. Sinon, une couverture colorée est générée.
       - name: bgg
@@ -120,9 +121,11 @@ content:
             label: Avis de Thyl
             component: avis_membre
       - name: photos
-        label: Photos de l'article
+        label: Photos de vos parties (3 maximum)
+        description: "Elles s'affichent dans l'article, sous le texte. On peut cliquer dessus pour les agrandir."
         type: object
         list:
+          max: 3
           collapsible:
             collapsed: true
             summary: "Photo {index}"
