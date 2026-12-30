@@ -3,12 +3,24 @@ title: "Nippon: Zaibatsu"
 date: 2026-12-30
 verdict: coeur
 redacteur: Philou
-resume: "Du déplacement d'ouvriers dans le Japon de l'ère industrielle, des choix cornéliens et des majorités bien plus méchantes qu'il n'y paraît. Coup de cœur pour Philou et Tim !"
-couverture: images/ludotheque/434367.jpg
+resume: >-
+  Du déplacement d'ouvriers dans le Japon de l'ère industrielle, des choix
+  cornéliens et des majorités bien plus méchantes qu'il n'y paraît. Coup de cœur
+  pour Philou et Tim !
+couverture: images/uploads/20261229-204805.jpg
 bgg: "434367"
 joueurs: 1 à 4
 duree: 60 à 120 min
 poids: 3.61
+avis:
+  philou:
+    note: 9
+    texte: >-
+      un jeu assez simple pour un expert , des choix tendus et cornéliens , un
+      jeu épuré qui ne déborde pas dans le tout much et une qualité éditoriale (
+      pour la version emperor ) qui frole la perfection. 
+
+      Une vrai belle découverte.
 ---
 *Essayé hier soir… et déjà coup de cœur pour Philou et Tim !*
 
