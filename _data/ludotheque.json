@@ -1770,23 +1770,6 @@
    "url_bgg": "https://boardgamegeek.com/boardgame/266964"
   },
   {
-   "id": "15173",
-   "nom": "Die Insel",
-   "annee": 2005,
-   "joueurs_min": 2,
-   "joueurs_max": 4,
-   "duree_min": 45,
-   "duree_max": 45,
-   "proprietaires": [
-    "Philou"
-   ],
-   "poids": 1.91,
-   "age": 10,
-   "note_bgg": 6.78,
-   "image": "images/ludotheque/15173.jpg",
-   "url_bgg": "https://boardgamegeek.com/boardgame/15173"
-  },
-  {
    "id": "320819",
    "nom": "Dinner in Paris",
    "annee": 2020,

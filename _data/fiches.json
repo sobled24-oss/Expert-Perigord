@@ -7,7 +7,8 @@
    "Life of the Amazonia": "368305",
    "The Castles of Burgundy": "363622",
    "Nippon: Zaibatsu": "434367",
-   "Wondrous Creatures": "400366"
+   "Wondrous Creatures": "400366",
+   "The Old King's Crown": "357873"
   },
   "perijeux": {
    "Life of the Amazonia": "368305",
@@ -198,6 +199,31 @@
    "editeur": "Bad Comet",
    "url_bgg": "https://boardgamegeek.com/boardgame/400366",
    "image": "images/ludotheque/400366.jpg"
+  },
+  "357873": {
+   "id": "357873",
+   "nom_bgg": "The Old King's Crown",
+   "annee": 2025,
+   "joueurs_min": 1,
+   "joueurs_max": 4,
+   "duree_min": 60,
+   "duree_max": 120,
+   "age": 12,
+   "poids": 3.73,
+   "note_bgg": 8.03,
+   "mecaniques": [
+    "Combats aux cartes",
+    "Construction de deck",
+    "Gestion de main",
+    "Actions simultanées",
+    "Pouvoirs asymétriques"
+   ],
+   "auteurs": [
+    "Pablo Clark"
+   ],
+   "editeur": "Eerie Idol Games",
+   "url_bgg": "https://boardgamegeek.com/boardgame/357873",
+   "image": "images/ludotheque/357873.jpg"
   },
   "441696": {
    "id": "441696",
