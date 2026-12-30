@@ -7,7 +7,6 @@ resume: >-
   Du déplacement d'ouvriers dans le Japon de l'ère industrielle, des choix
   cornéliens et des majorités bien plus méchantes qu'il n'y paraît. Coup de cœur
   pour Philou et Tim !
-couverture: images/uploads/20261229-204805.jpg
 bgg: "434367"
 joueurs: 1 à 4
 duree: 60 à 120 min
@@ -21,6 +20,8 @@ avis:
       pour la version emperor ) qui frole la perfection. 
 
       Une vrai belle découverte.
+photos:
+  - image: images/uploads/20261229-204805.jpg
 ---
 *Essayé hier soir… et déjà coup de cœur pour Philou et Tim !*
 
