@@ -2,8 +2,10 @@
 title: Covenant
 date: 2026-12-24
 redacteur: Philou
-resume: "Un jeu expert de pose d'ouvriers, développement et construction : à la tête d'un clan de nains, on reprend sa montagne aux gobelins, aux orcs et aux trolls. Serré, plein de combos, avec des combats sans hasard."
-couverture: images/ludotheque/429863.jpg
+resume: >-
+  Un jeu  de pose d'ouvriers, développement et construction : à la tête d'un
+  clan de nains, on reprend sa montagne aux gobelins, aux orcs et aux trolls.
+  Serré, plein de combos, avec des combats sans hasard.
 bgg: "429863"
 auteurs: Germán P. Millán
 joueurs: 1 à 4
