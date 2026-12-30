@@ -32,8 +32,8 @@
    "duree_min": 40,
    "duree_max": 160,
    "age": 14,
-   "poids": 3.31,
-   "note_bgg": 7.92,
+   "poids": 3.32,
+   "note_bgg": 7.91,
    "mecaniques": [
     "Événements",
     "Gestion de main",
@@ -132,7 +132,7 @@
    "duree_min": 70,
    "duree_max": 120,
    "age": 12,
-   "poids": 2.82,
+   "poids": 2.83,
    "note_bgg": 9.14,
    "mecaniques": [
     "Lancer de dés",
