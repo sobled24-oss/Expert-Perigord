@@ -36,7 +36,7 @@
    "duree_max": 160,
    "age": 14,
    "poids": 3.32,
-   "note_bgg": 7.91,
+   "note_bgg": 7.92,
    "mecaniques": [
     "Événements",
     "Gestion de main",
@@ -160,7 +160,7 @@
    "duree_min": 60,
    "duree_max": 120,
    "age": 15,
-   "poids": 3.62,
+   "poids": 3.63,
    "note_bgg": 8.47,
    "mecaniques": [
     "Majorité",
@@ -212,7 +212,7 @@
    "duree_max": 120,
    "age": 12,
    "poids": 3.73,
-   "note_bgg": 8.03,
+   "note_bgg": 8.02,
    "mecaniques": [
     "Combats aux cartes",
     "Construction de deck",
@@ -362,7 +362,7 @@
    "duree_max": 180,
    "age": 14,
    "poids": 4.44,
-   "note_bgg": 8.4,
+   "note_bgg": 8.41,
    "mecaniques": [
     "Majorité",
     "Gestion de main",
