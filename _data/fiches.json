@@ -35,7 +35,7 @@
    "duree_min": 40,
    "duree_max": 160,
    "age": 14,
-   "poids": 3.32,
+   "poids": 3.31,
    "note_bgg": 7.92,
    "mecaniques": [
     "Événements",
@@ -86,7 +86,7 @@
    "duree_max": 120,
    "age": 14,
    "poids": 3.44,
-   "note_bgg": 7.5,
+   "note_bgg": 7.52,
    "mecaniques": [
     "Événements",
     "Déplacement sur grille",
@@ -186,7 +186,7 @@
    "duree_min": 40,
    "duree_max": 80,
    "age": 14,
-   "poids": 3.02,
+   "poids": 3.03,
    "note_bgg": 8.01,
    "mecaniques": [
     "Bonus de fin de partie",
@@ -212,7 +212,7 @@
    "duree_max": 120,
    "age": 12,
    "poids": 3.73,
-   "note_bgg": 8.02,
+   "note_bgg": 8.03,
    "mecaniques": [
     "Combats aux cartes",
     "Construction de deck",
@@ -362,7 +362,7 @@
    "duree_max": 180,
    "age": 14,
    "poids": 4.44,
-   "note_bgg": 8.41,
+   "note_bgg": 8.4,
    "mecaniques": [
     "Majorité",
     "Gestion de main",
