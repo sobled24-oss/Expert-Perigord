@@ -4,7 +4,7 @@
   "Darnethil",
   "skkrohmagnon"
  ],
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "jeux": [
   {
    "id": "73369",
@@ -243,7 +243,7 @@
    "proprietaires": [
     "Tim"
    ],
-   "poids": 2.56,
+   "poids": 2.57,
    "age": 13,
    "note_bgg": 7.34,
    "image": "images/ludotheque/48726.jpg",
@@ -464,7 +464,7 @@
    ],
    "poids": 2.55,
    "age": 10,
-   "note_bgg": 7.79,
+   "note_bgg": 7.8,
    "image": "images/ludotheque/304531.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/304531"
   },
@@ -1678,9 +1678,9 @@
    "proprietaires": [
     "Philou"
    ],
-   "poids": 2.69,
+   "poids": 2.7,
    "age": 14,
-   "note_bgg": 7.88,
+   "note_bgg": 7.87,
    "image": "images/ludotheque/322708.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/322708"
   },
@@ -2418,7 +2418,7 @@
    ],
    "poids": 3.68,
    "age": 14,
-   "note_bgg": 7.63,
+   "note_bgg": 7.62,
    "image": "images/ludotheque/379928.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/379928"
   },
@@ -2450,7 +2450,7 @@
    "proprietaires": [
     "Tim"
    ],
-   "poids": 1.95,
+   "poids": 1.96,
    "age": 10,
    "note_bgg": 7.54,
    "image": "images/ludotheque/385761.jpg",
@@ -2882,9 +2882,9 @@
    "proprietaires": [
     "Philou"
    ],
-   "poids": 3.31,
+   "poids": 3.32,
    "age": 14,
-   "note_bgg": 7.92,
+   "note_bgg": 7.91,
    "image": "images/ludotheque/469383.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/469383"
   },
@@ -2916,7 +2916,7 @@
    "proprietaires": [
     "Philou"
    ],
-   "poids": 2.01,
+   "poids": 2.02,
    "age": 10,
    "note_bgg": 8.05,
    "image": "images/ludotheque/414317.jpg",
@@ -2986,7 +2986,7 @@
    ],
    "poids": 4.23,
    "age": 14,
-   "note_bgg": 8.35,
+   "note_bgg": 8.36,
    "extensions": [
     {
      "id": "337971",
@@ -3492,7 +3492,7 @@
    ],
    "poids": 4.11,
    "age": 14,
-   "note_bgg": 7.72,
+   "note_bgg": 7.73,
    "image": "images/ludotheque/316795.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/316795"
   },
@@ -4220,7 +4220,7 @@
    ],
    "poids": 1.4,
    "age": 8,
-   "note_bgg": 6.42,
+   "note_bgg": 6.41,
    "image": "images/ludotheque/431304.jpg",
    "url_bgg": "https://boardgamegeek.com/boardgame/431304"
   },
@@ -5045,7 +5045,7 @@
    "proprietaires": [
     "Philou"
    ],
-   "poids": 4.25,
+   "poids": 4.27,
    "age": 14,
    "note_bgg": 7.84,
    "image": "images/ludotheque/428099.jpg",
@@ -5275,7 +5275,7 @@
    "proprietaires": [
     "Philou"
    ],
-   "poids": 4.26,
+   "poids": 4.27,
    "age": 14,
    "note_bgg": 7.94,
    "image": "images/ludotheque/382518.jpg",
@@ -6903,7 +6903,7 @@
    "proprietaires": [
     "Tim"
    ],
-   "poids": 1.91,
+   "poids": 1.92,
    "age": 8,
    "note_bgg": 7.52,
    "image": "images/ludotheque/14996.jpg",
